@@ -201,35 +201,35 @@
   },
   "NVIDIA": {
     "date": "2026-11-28",
-    "today_max_jobs": 0,
-    "today_last_error": "NVIDIA: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+    "today_max_jobs": 80,
+    "today_last_error": null,
     "historical_max_jobs": 440,
-    "consecutive_bad_days": 2,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Intel": {
     "date": "2026-11-28",
-    "today_max_jobs": 0,
-    "today_last_error": "Intel: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
+    "today_max_jobs": 40,
+    "today_last_error": null,
     "historical_max_jobs": 534,
-    "consecutive_bad_days": 3,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Broadcom": {
     "date": "2026-11-28",
-    "today_max_jobs": 0,
-    "today_last_error": "Broadcom: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
+    "today_max_jobs": 60,
+    "today_last_error": null,
     "historical_max_jobs": 412,
-    "consecutive_bad_days": 3,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Marvell": {
     "date": "2026-11-28",
-    "today_max_jobs": 0,
-    "today_last_error": "Marvell: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
+    "today_max_jobs": 60,
+    "today_last_error": null,
     "historical_max_jobs": 471,
-    "consecutive_bad_days": 8,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Google Silicon": {
     "date": "2026-11-28",
@@ -450,7 +450,7 @@
   "LinkedIn": {
     "date": "2026-11-28",
     "today_max_jobs": 38,
-    "today_last_error": null,
+    "today_last_error": "LinkedIn: LinkedIn pagination repeated job IDs",
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -465,7 +465,7 @@
   },
   "Waymo": {
     "date": "2026-11-28",
-    "today_max_jobs": 352,
+    "today_max_jobs": 354,
     "today_last_error": null,
     "historical_max_jobs": 400,
     "consecutive_bad_days": 0,
@@ -713,7 +713,7 @@
   },
   "QRT": {
     "date": "2026-11-28",
-    "today_max_jobs": 207,
+    "today_max_jobs": 208,
     "today_last_error": null,
     "historical_max_jobs": 211,
     "consecutive_bad_days": 0,
@@ -737,8 +737,8 @@
   },
   "Salesforce": {
     "date": "2026-11-28",
-    "today_max_jobs": 0,
-    "today_last_error": "Salesforce: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs",
+    "today_max_jobs": 60,
+    "today_last_error": null,
     "historical_max_jobs": 540,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -793,8 +793,8 @@
   },
   "Cadence": {
     "date": "2026-11-28",
-    "today_max_jobs": 0,
-    "today_last_error": "Cadence: 429 Client Error: Too Many Requests for url: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/external_careers/jobs",
+    "today_max_jobs": 20,
+    "today_last_error": null,
     "historical_max_jobs": 541,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -1017,7 +1017,7 @@
   },
   "ElevenLabs": {
     "date": "2026-11-28",
-    "today_max_jobs": 108,
+    "today_max_jobs": 109,
     "today_last_error": null,
     "historical_max_jobs": 256,
     "consecutive_bad_days": 0,
