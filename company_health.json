@@ -217,7 +217,7 @@
   },
   "Broadcom": {
     "date": "2026-11-28",
-    "today_max_jobs": 60,
+    "today_max_jobs": 80,
     "today_last_error": null,
     "historical_max_jobs": 412,
     "consecutive_bad_days": 0,
@@ -450,7 +450,7 @@
   "LinkedIn": {
     "date": "2026-11-28",
     "today_max_jobs": 38,
-    "today_last_error": "LinkedIn: LinkedIn pagination repeated job IDs",
+    "today_last_error": null,
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
