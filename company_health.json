@@ -202,7 +202,7 @@
   "NVIDIA": {
     "date": "2026-11-29",
     "today_max_jobs": 20,
-    "today_last_error": null,
+    "today_last_error": "NVIDIA: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
     "historical_max_jobs": 440,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -210,7 +210,7 @@
   "Intel": {
     "date": "2026-11-29",
     "today_max_jobs": 20,
-    "today_last_error": null,
+    "today_last_error": "Intel: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
     "historical_max_jobs": 534,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -226,7 +226,7 @@
   "Marvell": {
     "date": "2026-11-29",
     "today_max_jobs": 40,
-    "today_last_error": null,
+    "today_last_error": "Marvell: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
     "historical_max_jobs": 471,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -329,7 +329,7 @@
   },
   "Snap": {
     "date": "2026-11-29",
-    "today_max_jobs": 130,
+    "today_max_jobs": 199,
     "today_last_error": null,
     "historical_max_jobs": 221,
     "consecutive_bad_days": 0,
@@ -450,7 +450,7 @@
   "LinkedIn": {
     "date": "2026-11-29",
     "today_max_jobs": 10,
-    "today_last_error": null,
+    "today_last_error": "LinkedIn: LinkedIn pagination repeated job IDs",
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -530,7 +530,7 @@
   "Boston Dynamics": {
     "date": "2026-11-29",
     "today_max_jobs": 87,
-    "today_last_error": null,
+    "today_last_error": "Boston Dynamics: Boston Dynamics returned no job cards on page 1",
     "historical_max_jobs": 92,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -673,7 +673,7 @@
   },
   "Cohere": {
     "date": "2026-11-29",
-    "today_max_jobs": 121,
+    "today_max_jobs": 122,
     "today_last_error": null,
     "historical_max_jobs": 152,
     "consecutive_bad_days": 0,
@@ -753,7 +753,7 @@
   },
   "Cloudflare": {
     "date": "2026-11-29",
-    "today_max_jobs": 532,
+    "today_max_jobs": 533,
     "today_last_error": null,
     "historical_max_jobs": 533,
     "consecutive_bad_days": 0,
@@ -769,7 +769,7 @@
   },
   "SpaceX": {
     "date": "2026-11-29",
-    "today_max_jobs": 2891,
+    "today_max_jobs": 2892,
     "today_last_error": null,
     "historical_max_jobs": 2914,
     "consecutive_bad_days": 0,
@@ -953,7 +953,7 @@
   },
   "Mistral AI": {
     "date": "2026-11-29",
-    "today_max_jobs": 268,
+    "today_max_jobs": 269,
     "today_last_error": null,
     "historical_max_jobs": 269,
     "consecutive_bad_days": 0,
@@ -969,7 +969,7 @@
   },
   "Man Group": {
     "date": "2026-11-29",
-    "today_max_jobs": 64,
+    "today_max_jobs": 65,
     "today_last_error": null,
     "historical_max_jobs": 72,
     "consecutive_bad_days": 0,
@@ -1177,7 +1177,7 @@
   },
   "Dyna Robotics": {
     "date": "2026-11-29",
-    "today_max_jobs": 25,
+    "today_max_jobs": 26,
     "today_last_error": null,
     "historical_max_jobs": 31,
     "consecutive_bad_days": 0,
