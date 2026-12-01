@@ -41,7 +41,7 @@
   },
   "Optiver": {
     "date": "2026-11-30",
-    "today_max_jobs": 147,
+    "today_max_jobs": 148,
     "today_last_error": null,
     "historical_max_jobs": 178,
     "consecutive_bad_days": 0,
@@ -105,7 +105,7 @@
   },
   "Point72": {
     "date": "2026-11-30",
-    "today_max_jobs": 201,
+    "today_max_jobs": 202,
     "today_last_error": null,
     "historical_max_jobs": 239,
     "consecutive_bad_days": 0,
@@ -129,7 +129,7 @@
   },
   "Schonfeld": {
     "date": "2026-11-30",
-    "today_max_jobs": 66,
+    "today_max_jobs": 67,
     "today_last_error": null,
     "historical_max_jobs": 83,
     "consecutive_bad_days": 0,
@@ -265,7 +265,7 @@
   },
   "Amazon": {
     "date": "2026-11-30",
-    "today_max_jobs": 2085,
+    "today_max_jobs": 2097,
     "today_last_error": null,
     "historical_max_jobs": 2133,
     "consecutive_bad_days": 0,
@@ -273,7 +273,7 @@
   },
   "Roblox": {
     "date": "2026-11-30",
-    "today_max_jobs": 256,
+    "today_max_jobs": 260,
     "today_last_error": null,
     "historical_max_jobs": 277,
     "consecutive_bad_days": 0,
@@ -353,7 +353,7 @@
   },
   "Anthropic": {
     "date": "2026-11-30",
-    "today_max_jobs": 627,
+    "today_max_jobs": 629,
     "today_last_error": null,
     "historical_max_jobs": 683,
     "consecutive_bad_days": 0,
@@ -370,7 +370,7 @@
   "Cursor / Anysphere": {
     "date": "2026-11-30",
     "today_max_jobs": 86,
-    "today_last_error": null,
+    "today_last_error": "Cursor / Anysphere: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true",
     "historical_max_jobs": 137,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -393,9 +393,9 @@
   },
   "Notion": {
     "date": "2026-11-30",
-    "today_max_jobs": 173,
+    "today_max_jobs": 177,
     "today_last_error": null,
-    "historical_max_jobs": 174,
+    "historical_max_jobs": 177,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -425,7 +425,7 @@
   },
   "Robinhood": {
     "date": "2026-11-30",
-    "today_max_jobs": 162,
+    "today_max_jobs": 163,
     "today_last_error": null,
     "historical_max_jobs": 182,
     "consecutive_bad_days": 0,
@@ -441,7 +441,7 @@
   },
   "Vercel": {
     "date": "2026-11-30",
-    "today_max_jobs": 85,
+    "today_max_jobs": 86,
     "today_last_error": null,
     "historical_max_jobs": 96,
     "consecutive_bad_days": 0,
@@ -449,7 +449,7 @@
   },
   "LinkedIn": {
     "date": "2026-11-30",
-    "today_max_jobs": 4,
+    "today_max_jobs": 10,
     "today_last_error": null,
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
@@ -465,7 +465,7 @@
   },
   "Waymo": {
     "date": "2026-11-30",
-    "today_max_jobs": 351,
+    "today_max_jobs": 353,
     "today_last_error": null,
     "historical_max_jobs": 400,
     "consecutive_bad_days": 0,
@@ -497,7 +497,7 @@
   },
   "Skydio": {
     "date": "2026-11-30",
-    "today_max_jobs": 186,
+    "today_max_jobs": 187,
     "today_last_error": null,
     "historical_max_jobs": 196,
     "consecutive_bad_days": 0,
@@ -529,7 +529,7 @@
   },
   "Boston Dynamics": {
     "date": "2026-11-30",
-    "today_max_jobs": 87,
+    "today_max_jobs": 88,
     "today_last_error": null,
     "historical_max_jobs": 92,
     "consecutive_bad_days": 0,
@@ -601,7 +601,7 @@
   },
   "Pyka": {
     "date": "2026-11-30",
-    "today_max_jobs": 16,
+    "today_max_jobs": 17,
     "today_last_error": null,
     "historical_max_jobs": 22,
     "consecutive_bad_days": 0,
@@ -666,7 +666,7 @@
   "xAI": {
     "date": "2026-11-30",
     "today_max_jobs": 300,
-    "today_last_error": null,
+    "today_last_error": "xAI: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true",
     "historical_max_jobs": 312,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -697,7 +697,7 @@
   },
   "Groq": {
     "date": "2026-11-30",
-    "today_max_jobs": 30,
+    "today_max_jobs": 31,
     "today_last_error": null,
     "historical_max_jobs": 42,
     "consecutive_bad_days": 0,
@@ -769,9 +769,9 @@
   },
   "SpaceX": {
     "date": "2026-11-30",
-    "today_max_jobs": 2938,
+    "today_max_jobs": 3219,
     "today_last_error": null,
-    "historical_max_jobs": 2938,
+    "historical_max_jobs": 3219,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -857,7 +857,7 @@
   },
   "Wing": {
     "date": "2026-11-30",
-    "today_max_jobs": 40,
+    "today_max_jobs": 41,
     "today_last_error": null,
     "historical_max_jobs": 57,
     "consecutive_bad_days": 0,
@@ -889,7 +889,7 @@
   },
   "Gecko Robotics": {
     "date": "2026-11-30",
-    "today_max_jobs": 24,
+    "today_max_jobs": 25,
     "today_last_error": null,
     "historical_max_jobs": 25,
     "consecutive_bad_days": 0,
@@ -977,7 +977,7 @@
   },
   "AMD": {
     "date": "2026-11-30",
-    "today_max_jobs": 1183,
+    "today_max_jobs": 1188,
     "today_last_error": null,
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 0,
@@ -1017,7 +1017,7 @@
   },
   "ElevenLabs": {
     "date": "2026-11-30",
-    "today_max_jobs": 104,
+    "today_max_jobs": 105,
     "today_last_error": null,
     "historical_max_jobs": 256,
     "consecutive_bad_days": 0,
@@ -1033,7 +1033,7 @@
   },
   "Luma AI": {
     "date": "2026-11-30",
-    "today_max_jobs": 10,
+    "today_max_jobs": 11,
     "today_last_error": null,
     "historical_max_jobs": 52,
     "consecutive_bad_days": 0,
@@ -1041,7 +1041,7 @@
   },
   "Together AI": {
     "date": "2026-11-30",
-    "today_max_jobs": 80,
+    "today_max_jobs": 81,
     "today_last_error": null,
     "historical_max_jobs": 88,
     "consecutive_bad_days": 0,
@@ -1065,7 +1065,7 @@
   },
   "Fireworks AI": {
     "date": "2026-11-30",
-    "today_max_jobs": 103,
+    "today_max_jobs": 104,
     "today_last_error": null,
     "historical_max_jobs": 105,
     "consecutive_bad_days": 0,
@@ -1105,7 +1105,7 @@
   },
   "Pickle Robot": {
     "date": "2026-11-30",
-    "today_max_jobs": 11,
+    "today_max_jobs": 13,
     "today_last_error": null,
     "historical_max_jobs": 15,
     "consecutive_bad_days": 0,
@@ -1129,7 +1129,7 @@
   },
   "Bright Machines": {
     "date": "2026-11-30",
-    "today_max_jobs": 14,
+    "today_max_jobs": 16,
     "today_last_error": null,
     "historical_max_jobs": 18,
     "consecutive_bad_days": 0,
