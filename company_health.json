@@ -1230,5 +1230,37 @@
     "historical_max_jobs": 5,
     "consecutive_bad_days": 0,
     "alerted": false
+  },
+  "Rivian": {
+    "date": "2026-12-02",
+    "today_max_jobs": 1021,
+    "today_last_error": null,
+    "historical_max_jobs": 1021,
+    "consecutive_bad_days": 0,
+    "alerted": false
+  },
+  "Astranis": {
+    "date": "2026-12-02",
+    "today_max_jobs": 164,
+    "today_last_error": null,
+    "historical_max_jobs": 164,
+    "consecutive_bad_days": 0,
+    "alerted": false
+  },
+  "CesiumAstro": {
+    "date": "2026-12-02",
+    "today_max_jobs": 391,
+    "today_last_error": null,
+    "historical_max_jobs": 391,
+    "consecutive_bad_days": 0,
+    "alerted": false
+  },
+  "Lightmatter": {
+    "date": "2026-12-02",
+    "today_max_jobs": 86,
+    "today_last_error": null,
+    "historical_max_jobs": 86,
+    "consecutive_bad_days": 0,
+    "alerted": false
   }
 }
