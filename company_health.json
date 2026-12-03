@@ -33,7 +33,7 @@
   },
   "Jump Trading": {
     "date": "2026-12-02",
-    "today_max_jobs": 81,
+    "today_max_jobs": 82,
     "today_last_error": null,
     "historical_max_jobs": 114,
     "consecutive_bad_days": 0,
@@ -265,7 +265,7 @@
   },
   "Amazon": {
     "date": "2026-12-02",
-    "today_max_jobs": 2089,
+    "today_max_jobs": 2094,
     "today_last_error": null,
     "historical_max_jobs": 2133,
     "consecutive_bad_days": 0,
@@ -297,7 +297,7 @@
   },
   "Airbnb": {
     "date": "2026-12-02",
-    "today_max_jobs": 188,
+    "today_max_jobs": 189,
     "today_last_error": null,
     "historical_max_jobs": 217,
     "consecutive_bad_days": 0,
@@ -329,7 +329,7 @@
   },
   "Snap": {
     "date": "2026-12-02",
-    "today_max_jobs": 204,
+    "today_max_jobs": 205,
     "today_last_error": null,
     "historical_max_jobs": 221,
     "consecutive_bad_days": 0,
@@ -345,7 +345,7 @@
   },
   "OpenAI": {
     "date": "2026-12-02",
-    "today_max_jobs": 869,
+    "today_max_jobs": 871,
     "today_last_error": null,
     "historical_max_jobs": 877,
     "consecutive_bad_days": 0,
@@ -377,7 +377,7 @@
   },
   "Applied Intuition": {
     "date": "2026-12-02",
-    "today_max_jobs": 327,
+    "today_max_jobs": 328,
     "today_last_error": null,
     "historical_max_jobs": 336,
     "consecutive_bad_days": 0,
@@ -433,7 +433,7 @@
   },
   "Coinbase": {
     "date": "2026-12-02",
-    "today_max_jobs": 257,
+    "today_max_jobs": 258,
     "today_last_error": null,
     "historical_max_jobs": 286,
     "consecutive_bad_days": 0,
@@ -473,7 +473,7 @@
   },
   "Zoox": {
     "date": "2026-12-02",
-    "today_max_jobs": 244,
+    "today_max_jobs": 246,
     "today_last_error": null,
     "historical_max_jobs": 249,
     "consecutive_bad_days": 0,
@@ -737,11 +737,11 @@
   },
   "Salesforce": {
     "date": "2026-12-02",
-    "today_max_jobs": 0,
-    "today_last_error": "Salesforce: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs",
+    "today_max_jobs": 80,
+    "today_last_error": null,
     "historical_max_jobs": 540,
-    "consecutive_bad_days": 3,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Snowflake": {
     "date": "2026-12-02",
@@ -857,7 +857,7 @@
   },
   "Wing": {
     "date": "2026-12-02",
-    "today_max_jobs": 40,
+    "today_max_jobs": 41,
     "today_last_error": null,
     "historical_max_jobs": 57,
     "consecutive_bad_days": 0,
@@ -985,7 +985,7 @@
   },
   "Cognition": {
     "date": "2026-12-02",
-    "today_max_jobs": 117,
+    "today_max_jobs": 120,
     "today_last_error": null,
     "historical_max_jobs": 120,
     "consecutive_bad_days": 0,
@@ -1129,7 +1129,7 @@
   },
   "Bright Machines": {
     "date": "2026-12-02",
-    "today_max_jobs": 13,
+    "today_max_jobs": 14,
     "today_last_error": null,
     "historical_max_jobs": 18,
     "consecutive_bad_days": 0,
@@ -1233,9 +1233,9 @@
   },
   "Rivian": {
     "date": "2026-12-02",
-    "today_max_jobs": 1021,
+    "today_max_jobs": 1022,
     "today_last_error": null,
-    "historical_max_jobs": 1021,
+    "historical_max_jobs": 1022,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -1273,9 +1273,9 @@
   },
   "Keysight": {
     "date": "2026-12-02",
-    "today_max_jobs": 778,
+    "today_max_jobs": 779,
     "today_last_error": null,
-    "historical_max_jobs": 778,
+    "historical_max_jobs": 779,
     "consecutive_bad_days": 0,
     "alerted": false
   },
