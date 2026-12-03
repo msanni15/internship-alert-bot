@@ -1680,6 +1680,44 @@ def fetch_boston_dynamics_jobs(company, token):
     return list(jobs.values())
 
 
+def fetch_synopsys_jobs(company, token):
+    jobs = {}
+    page = 1
+
+    while True:
+        url = f"{token}?{urlencode({'k': 'intern', 'p': page})}"
+        soup = BeautifulSoup(get_html(url, timeout=10), "html.parser")
+        results = soup.select_one("#search-results")
+        if (
+            results is None
+            or results.get("data-keywords") != "intern"
+            or int(results.get("data-current-page", 0)) != page
+        ):
+            raise ValueError(f"Synopsys returned unexpected search results for page {page}")
+
+        links = results.select("a.sr-job-link[data-job-id][href]")
+        if not links and int(results.get("data-total-job-results", 0)):
+            raise ValueError(f"Synopsys returned no job cards on page {page}")
+        for link in links:
+            title = link.select_one("h2")
+            location = link.select_one(".job-location")
+            posted = link.select_one(".job-date-posted")
+            if title is None or location is None:
+                raise ValueError("Synopsys returned an incomplete job card")
+            date_text = posted.get_text(" ", strip=True).removeprefix("Posted:").strip() if posted else ""
+            posted_date = datetime.strptime(date_text, "%m/%d/%Y").date().isoformat() if date_text else ""
+            job_id = link["data-job-id"]
+            jobs[job_id] = make_job(
+                "custom/synopsys", company, token, title.get_text(" ", strip=True),
+                job_id, urljoin(token, link["href"]),
+                location=location.get_text(" ", strip=True), updated_at=posted_date,
+            )
+
+        if page >= int(results["data-total-pages"]):
+            return list(jobs.values())
+        page += 1
+
+
 FETCHERS = {
     "custom/linkedin": fetch_linkedin_jobs,
     "custom/google": fetch_google_jobs,
@@ -1698,6 +1736,7 @@ FETCHERS = {
     "custom/workable": fetch_workable_jobs,
     "custom/gem": fetch_gem_jobs,
     "custom/jibe": fetch_jibe_jobs,
+    "custom/synopsys": fetch_synopsys_jobs,
     "custom/aurora": fetch_aurora_jobs,
 }
 
