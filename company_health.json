@@ -1262,5 +1262,61 @@
     "historical_max_jobs": 86,
     "consecutive_bad_days": 0,
     "alerted": false
+  },
+  "Altera": {
+    "date": "2026-12-02",
+    "today_max_jobs": 0,
+    "today_last_error": "Altera: 429 Client Error: Too Many Requests for url: https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/Altera/jobs",
+    "historical_max_jobs": 0,
+    "consecutive_bad_days": 0,
+    "alerted": false
+  },
+  "Keysight": {
+    "date": "2026-12-02",
+    "today_max_jobs": 778,
+    "today_last_error": null,
+    "historical_max_jobs": 778,
+    "consecutive_bad_days": 0,
+    "alerted": false
+  },
+  "Garmin": {
+    "date": "2026-12-02",
+    "today_max_jobs": 434,
+    "today_last_error": null,
+    "historical_max_jobs": 434,
+    "consecutive_bad_days": 0,
+    "alerted": false
+  },
+  "Tenstorrent": {
+    "date": "2026-12-02",
+    "today_max_jobs": 13,
+    "today_last_error": null,
+    "historical_max_jobs": 13,
+    "consecutive_bad_days": 0,
+    "alerted": false
+  },
+  "Lattice Semiconductor": {
+    "date": "2026-12-02",
+    "today_max_jobs": 80,
+    "today_last_error": null,
+    "historical_max_jobs": 80,
+    "consecutive_bad_days": 0,
+    "alerted": false
+  },
+  "Microchip Technology": {
+    "date": "2026-12-02",
+    "today_max_jobs": 80,
+    "today_last_error": null,
+    "historical_max_jobs": 80,
+    "consecutive_bad_days": 0,
+    "alerted": false
+  },
+  "Synopsys": {
+    "date": "2026-12-02",
+    "today_max_jobs": 26,
+    "today_last_error": null,
+    "historical_max_jobs": 26,
+    "consecutive_bad_days": 0,
+    "alerted": false
   }
 }
