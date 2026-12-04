@@ -6472,5 +6472,41 @@
     "title": "Engineering Documentation and AI Automation Internship (16-Month Co-op)",
     "url": "https://careers.synopsys.com/job/nepean/engineering-documentation-and-ai-automation-internship-16-month-co-op/44408/103136134960",
     "updated_at": "2026-11-08"
+  },
+  "custom/amazon:Amazon:711be6eb-d795-4ab7-b6a7-c6ac0082ff03": {
+    "company": "Amazon",
+    "title": "Robotics - System Admin Engineer Intern 2027",
+    "url": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027",
+    "updated_at": "December  3, 2026"
+  },
+  "lever:Toyota Research Institute:16ca9377-715c-44e2-a0de-494e3d2bb5a3": {
+    "company": "Toyota Research Institute",
+    "title": "Robotics Intern, Research Transfer and Operations",
+    "url": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3",
+    "updated_at": 1796342639508
+  },
+  "lever:Toyota Research Institute:11f5b186-4016-43b8-b180-12ec70f95149": {
+    "company": "Toyota Research Institute",
+    "title": "Robotics Intern, Tactile Sensing",
+    "url": "https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149",
+    "updated_at": 1796314562970
+  },
+  "ashby:Sunday Robotics:https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50": {
+    "company": "Sunday Robotics",
+    "title": "Robotics Systems Engineering Intern - Spring 2027",
+    "url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50",
+    "updated_at": "2026-12-04T00:57:09.476+00:00"
+  },
+  "custom/jibe:Keysight:60404": {
+    "company": "Keysight",
+    "title": "Machine Learning Engineer - Internship",
+    "url": "https://careers-keysight.icims.com/jobs/60404/login",
+    "updated_at": "2026-12-04T00:18:00+0000"
+  },
+  "custom/synopsys:Synopsys:104115203120": {
+    "company": "Synopsys",
+    "title": "Summer 2027: ASIC/SoC RTL Design Internship",
+    "url": "https://careers.synopsys.com/job/sunnyvale/summer-2027-asic-soc-rtl-design-internship/44408/104115203120",
+    "updated_at": "2026-12-02"
   }
 }
