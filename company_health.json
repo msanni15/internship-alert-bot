@@ -201,11 +201,11 @@
   },
   "NVIDIA": {
     "date": "2026-12-05",
-    "today_max_jobs": 0,
-    "today_last_error": "NVIDIA: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+    "today_max_jobs": 60,
+    "today_last_error": null,
     "historical_max_jobs": 440,
-    "consecutive_bad_days": 4,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Intel": {
     "date": "2026-12-05",
@@ -321,7 +321,7 @@
   },
   "Pinterest": {
     "date": "2026-12-05",
-    "today_max_jobs": 144,
+    "today_max_jobs": 145,
     "today_last_error": null,
     "historical_max_jobs": 226,
     "consecutive_bad_days": 0,
@@ -529,8 +529,8 @@
   },
   "Boston Dynamics": {
     "date": "2026-12-05",
-    "today_max_jobs": 0,
-    "today_last_error": "Boston Dynamics: Boston Dynamics returned an incomplete job card",
+    "today_max_jobs": 92,
+    "today_last_error": null,
     "historical_max_jobs": 92,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -641,9 +641,9 @@
   },
   "Seven Research": {
     "date": "2026-12-05",
-    "today_max_jobs": 13,
+    "today_max_jobs": 16,
     "today_last_error": null,
-    "historical_max_jobs": 13,
+    "historical_max_jobs": 16,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -737,9 +737,9 @@
   },
   "Salesforce": {
     "date": "2026-12-05",
-    "today_max_jobs": 680,
+    "today_max_jobs": 700,
     "today_last_error": null,
-    "historical_max_jobs": 680,
+    "historical_max_jobs": 700,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -769,7 +769,7 @@
   },
   "SpaceX": {
     "date": "2026-12-05",
-    "today_max_jobs": 3360,
+    "today_max_jobs": 3363,
     "today_last_error": null,
     "historical_max_jobs": 3375,
     "consecutive_bad_days": 0,
@@ -1249,9 +1249,9 @@
   },
   "CesiumAstro": {
     "date": "2026-12-05",
-    "today_max_jobs": 389,
+    "today_max_jobs": 397,
     "today_last_error": null,
-    "historical_max_jobs": 394,
+    "historical_max_jobs": 397,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -1297,19 +1297,19 @@
   },
   "Lattice Semiconductor": {
     "date": "2026-12-05",
-    "today_max_jobs": 0,
-    "today_last_error": "Lattice Semiconductor: 429 Client Error: Too Many Requests for url: https://latticesemi.wd5.myworkdayjobs.com/wday/cxs/latticesemi/latticesemiconductorscareers/jobs",
+    "today_max_jobs": 40,
+    "today_last_error": null,
     "historical_max_jobs": 80,
-    "consecutive_bad_days": 2,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Microchip Technology": {
     "date": "2026-12-05",
-    "today_max_jobs": 0,
-    "today_last_error": "Microchip Technology: 429 Client Error: Too Many Requests for url: https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs",
+    "today_max_jobs": 40,
+    "today_last_error": null,
     "historical_max_jobs": 80,
-    "consecutive_bad_days": 2,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Synopsys": {
     "date": "2026-12-05",
