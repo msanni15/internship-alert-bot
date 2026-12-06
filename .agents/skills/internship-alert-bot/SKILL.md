@@ -1,11 +1,19 @@
 ---
 name: internship-alert-bot
-description: Diagnose missed internship emails, audit listing sources, and maintain the internship-alert-bot watchlists and filters in this repository.
+description: Verify internship alert eligibility, diagnose missed emails and listing-source failures, and maintain this repository's watchlists and filters.
 ---
 
-- Check `companies.csv` and `companies_browser.csv` for employer aliases before declaring an employer missing or adding it. A `custom/manual` row is a placeholder. Check for coverage in the other workflow.
-- Start a health check with existing workflow logs and `company_health.json`. Reading logs uses no Actions minutes. For a fresh local API check, run `DRY_RUN=true TARGET_COMPANIES='Rivian,Lightmatter' python monitor.py`. If the checkout predates `TARGET_COMPANIES`, use `TEST_COMPANY` for one employer. For a browser source, run `DRY_RUN=true TEST_COMPANY=qualcomm python monitor_browser.py` in an environment with Playwright. Use the repo's virtual environment when available. A dry run prints results without sending email or saving state. Use local verification by default to conserve Actions minutes. Only dispatch GitHub Actions when requested.
-- For a missed alert, use the official URL or requisition ID to find the employer, source, fetch result, and matching entries in both seen-jobs files. Reproduce `is_relevant_job` with the normalized title, location, posting date, and internship metadata. For API alerts, consider application-link validation as well. Report which step excluded the job if the evidence establishes that. A current reproduction cannot prove what happened on a past run, and a seen record cannot prove delivery to the inbox.
-- Verify any replacement source against the employer's official careers site and the bot's actual fetcher. Preserve job IDs for the same requisitions. Distinguish a rate-limited fetch, cooldown deferral, partial results, an explicit empty board, and a stale endpoint. A successful first page confirms access, while pagination determines coverage.
-- For a filter change, check matching and excluded examples through the shared filter. Preserve US and Canadian options on multi-location listings. Run `python -m unittest discover -s tests` when the checkout includes the tests.
-- In your result, distinguish a local edit from a push, a configured board from a verified fetch, and a discovered job from a sent alert. Before a deployment, account for scheduled runs committing state to `main`.
+## Verify a company or listing
+
+Run `verify.py` from the repository checkout using its virtual environment when available. The verifier reads the watchlists and seen-job state, fetches the selected sources, and uses the same alert checks as the monitors. It does not send email, save alert state, or dispatch Actions. Avoid using either monitor's main entry point for verification.
+
+- Source check: `python verify.py --company 'Rivian'`. Repeat `--company` for multiple exact names. Check both CSVs for aliases and manual placeholders. Browser sources need Playwright and Chromium.
+- Job check: `python verify.py --job '<official URL>'`. Add `--company '<watchlist name>'` if the URL or requisition ID does not identify one employer.
+- Full audit: use `--all` only when the user requests all sources. Prefer existing Actions logs for a recent scheduled result. Reading logs uses no Actions minutes. Dispatch runs only on request.
+
+## Interpret the evidence
+
+- Report the check time, environment, commit, and any changed inputs when they affect the conclusion. A local result establishes behavior for that checkout. For a historical email or production incident, identify the relevant run and its commit before attributing it to a filter or fix.
+- A completed fetch shows the connector returned normally. Call out partial pagination, cooldown deferrals, errors, skipped placeholders, and empty results. A missing match from a partial or failed fetch leaves coverage unverified. A seen record shows the bot recorded the job and cannot establish inbox delivery.
+- For a matched job, report the stopping decision and the relevant evidence, such as the listed location or Workday URL location, an explicit graduate requirement, a seen-job key, or a missing application link. A timeout or access restriction leaves the link unverified and can still yield `would_alert`. Preserve confirmed US or Canadian options on multi-location postings.
+- Verify board replacements through the employer's public careers site and the actual fetcher. Preserve identifiers for existing requisitions when possible. For code changes, run the relevant regression tests and report separately whether the change was pushed or exercised by a scheduled run.

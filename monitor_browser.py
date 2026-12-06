@@ -9,6 +9,7 @@ from monitor import (
     DEBUG_JOBS,
     DRY_RUN,
     SEARCH_TERMS,
+    evaluate_alert,
     TEST_COMPANY,
     format_email_body,
     format_email_subject,
@@ -831,19 +832,14 @@ def find_new_jobs(page, companies, seen_jobs):
             if DEBUG_JOBS:
                 print(f"JOB: {job['company']} | {job.get('title', '')} | {job.get('location', '')}")
 
-            is_relevant, matched_keywords = is_relevant_job(job)
-
-            if not is_relevant:
+            result = evaluate_alert(job, seen_jobs, api_checks=False)
+            if result["decision"] in {"already_seen", "would_alert"}:
+                stats["relevant_jobs_found"] += 1
+            if result["decision"] != "would_alert":
                 continue
-
-            stats["relevant_jobs_found"] += 1
 
             seen_key = make_seen_key(job)
-
-            if seen_key in seen_jobs:
-                continue
-
-            job["matched_keywords"] = matched_keywords
+            job["matched_keywords"] = result["matched_keywords"]
             job["seen_key"] = seen_key
             new_jobs.append(job)
 

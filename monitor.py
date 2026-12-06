@@ -381,13 +381,13 @@ def get_html(url, timeout=20, *, pace=False):
     return response.text
 
 
-def is_url_healthy(url, timeout=10):
+def application_link_status(url, timeout=10):
     # GET with stream=True instead of HEAD - some job-board CDNs mishandle
     # or block HEAD (405/406) even though the page loads fine on GET, and
     # streaming means we still don't pay for downloading the full body,
     # just enough to read the status line before closing the connection.
     if not url:
-        return False
+        return "missing"
 
     try:
         options = {
@@ -402,12 +402,19 @@ def is_url_healthy(url, timeout=10):
         response.close()
         # Access restrictions and service errors leave the application link
         # unverified. Only a missing or removed posting is conclusive.
-        return response.status_code not in {404, 410}
+        if response.status_code in {404, 410}:
+            return "missing"
+        return "reachable" if response.status_code < 400 else "unverified"
     except requests.exceptions.RequestException:
         # A failed check (timeout, DNS blip, connection reset) isn't proof
         # the link is broken - fail open rather than silently dropping a
         # real job because of an unrelated network hiccup.
-        return True
+        return "unverified"
+
+
+
+def is_url_healthy(url, timeout=10):
+    return application_link_status(url, timeout) != "missing"
 
 
 def post_workday_json(url, json_body=None, attempts=2):
@@ -617,6 +624,7 @@ def filter_companies_for_test(companies):
         companies = [row for row in companies
                      if row.get("company", "").strip().casefold() in targets]
         print(f"Targeted run. Checking {len(companies)} company row(s).")
+        return companies
 
     if not TEST_COMPANY:
         return companies
@@ -1886,25 +1894,25 @@ def requires_graduate_degree(description):
     return False
 
 
-def is_relevant_job(job):
+def job_filter_result(job):
     title = job.get("title", "").lower()
     location = job.get("location", "")
 
     if any(has_keyword(title, keyword) for keyword in BLOCKED_TITLE_KEYWORDS):
-        return False, []
+        return "title_excluded", []
 
     # Intel confirmed this requisition requires graduate enrollment, even
     # though its title omits the degree level and details can return HTTP 429.
     if job.get("company") == "Intel" and any(
         has_keyword(job.get(field), "JR0287640") for field in ("id", "url")
     ):
-        return False, []
+        return "graduate_only", []
 
     if has_blocked_international_location(location, url_location=job.get("url_location", "")):
-        return False, []
+        return "foreign_location", []
 
     if not is_recent_enough(job):
-        return False, []
+        return "posting_too_old", []
 
     intern_matches = get_matched_keywords(title, INTERN_KEYWORDS)
     role_matches = get_matched_keywords(title, ROLE_KEYWORDS)
@@ -1915,13 +1923,57 @@ def is_relevant_job(job):
         matched_keywords = sorted(set(matched_keywords + ["employment type: internship"]))
 
     is_internship = bool(intern_matches) or job.get("is_internship_meta", False)
-    is_relevant = is_internship and bool(role_matches)
+    if not is_internship:
+        return "not_an_internship", matched_keywords
+    if not role_matches:
+        return "unmatched_role", matched_keywords
+    return "matched", matched_keywords
 
-    return is_relevant, matched_keywords
+
+def is_relevant_job(job):
+    result, keywords = job_filter_result(job)
+    return result == "matched", keywords
 
 
 def make_seen_key(job):
     return f"{job['source']}:{job['company']}:{job['id']}"
+
+
+def evaluate_alert(job, seen_jobs, *, api_checks):
+    decision, keywords = job_filter_result(job)
+    result = {
+        "decision": decision,
+        "matched_keywords": keywords,
+        "application_link": "not_checked",
+        "graduate_requirement": "not_checked",
+    }
+    if decision != "matched":
+        return result
+
+    if make_seen_key(job) in seen_jobs:
+        result["decision"] = "already_seen"
+        return result
+
+    if api_checks and job["company"] == "Intel" and job["source"] == "workday":
+        api_url, _, _ = get_workday_api_url(job["token"])
+        try:
+            info = get_workday_job_info(api_url, job["id"])
+        except requests.exceptions.RequestException:
+            info = {}
+        description = info.get("jobDescription")
+        result["graduate_requirement"] = "unverified" if not description else "checked"
+        if requires_graduate_degree(description):
+            result.update(decision="graduate_only", graduate_requirement="required")
+            return result
+
+    if api_checks:
+        result["application_link"] = application_link_status(job.get("url", ""))
+        if result["application_link"] == "missing":
+            result["decision"] = "missing_application_link"
+            return result
+
+    result["decision"] = "would_alert"
+    return result
 
 
 def fetch_one_company(row):
@@ -1982,38 +2034,19 @@ def find_new_jobs(companies, seen_jobs):
             if DEBUG_JOBS:
                 print(f"JOB: {job['company']} | {job.get('title', '')} | {job.get('location', '')}")
 
-            is_relevant, matched_keywords = is_relevant_job(job)
-
-            if not is_relevant:
+            result = evaluate_alert(job, seen_jobs, api_checks=True)
+            decision = result["decision"]
+            if decision == "graduate_only" and result["graduate_requirement"] == "required":
+                print(f"GRADUATE ONLY (skipping): {company} - {job['title']}")
+            if decision == "missing_application_link":
+                print(f"BROKEN LINK (skipping, will retry next run): {job['company']} - {job['title']} - {job.get('url', '')}")
+            if decision in {"already_seen", "missing_application_link", "would_alert"}:
+                stats["relevant_jobs_found"] += 1
+            if decision != "would_alert":
                 continue
-
-            stats["relevant_jobs_found"] += 1
 
             seen_key = make_seen_key(job)
-
-            if seen_key in seen_jobs:
-                continue
-
-            if company == "Intel" and job["source"] == "workday":
-                api_url, _, _ = get_workday_api_url(job["token"])
-                try:
-                    info = get_workday_job_info(api_url, job["id"])
-                except requests.exceptions.RequestException:
-                    info = {}
-                if requires_graduate_degree(info.get("jobDescription")):
-                    stats["relevant_jobs_found"] -= 1
-                    print(f"GRADUATE ONLY (skipping): {company} - {job['title']}")
-                    continue
-
-            if not is_url_healthy(job.get("url", "")):
-                # Deliberately not marked as seen - if this was a transient
-                # issue or a token bug that gets fixed, the next run picks
-                # it back up and sends it for real instead of it silently
-                # vanishing forever.
-                print(f"BROKEN LINK (skipping, will retry next run): {job['company']} - {job['title']} - {job.get('url', '')}")
-                continue
-
-            job["matched_keywords"] = matched_keywords
+            job["matched_keywords"] = result["matched_keywords"]
             job["seen_key"] = seen_key
             new_jobs.append(job)
 
@@ -2255,13 +2288,23 @@ def send_or_print_email(subject, body):
     send_email(subject, body)
 
 
+def restore_rate_limit_cooldowns(company_health):
+    rate_limited_until.clear()
+    rate_limited_until.update({
+        host: until
+        for host, until in company_health.get(RATE_LIMIT_STATE_KEY, {}).items()
+        if until > time.time()
+    })
+
+
 def main():
     if TEST_EMAIL_ONLY:
-        send_email(
+        send_or_print_email(
             "Test email from internship alert bot",
             "This is a test email. Your email setup is working.",
         )
-        print("Test email sent.")
+        if not DRY_RUN:
+            print("Test email sent.")
         return
 
     companies = filter_companies_for_test(load_companies())
@@ -2270,12 +2313,7 @@ def main():
     daily_state = load_daily_state()
     today_state = get_today_state(daily_state)
     company_health = load_company_health()
-    rate_limited_until.clear()
-    rate_limited_until.update({
-        host: until
-        for host, until in company_health.get(RATE_LIMIT_STATE_KEY, {}).items()
-        if until > time.time()
-    })
+    restore_rate_limit_cooldowns(company_health)
 
     new_jobs, errors, stats, company_results = find_new_jobs(companies, seen_jobs)
 

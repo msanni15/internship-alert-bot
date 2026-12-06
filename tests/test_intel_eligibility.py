@@ -32,7 +32,7 @@ class IntelEligibilityTests(unittest.TestCase):
                 self.subTest(requirement=requirement),
                 patch.object(monitor, "DRY_RUN", True),
                 patch.object(monitor, "fetch_one_company", return_value=(self.row, [job], None)),
-                patch.object(monitor, "is_url_healthy", return_value=True),
+                patch.object(monitor, "application_link_status", return_value="reachable"),
                 patch.object(monitor, "get_workday_job_info", return_value={
                     "jobDescription": f"<li>{requirement}</li>",
                     "timeType": "Full time",
