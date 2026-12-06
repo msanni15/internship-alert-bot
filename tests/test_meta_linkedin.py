@@ -58,7 +58,8 @@ class LinkedInTests(unittest.TestCase):
             monitor.parse_linkedin_jobs(linkedin_card(employer='other'), 'LinkedIn', '1337')
 
     def test_paginate_short_pages_deduplicate_queries(self):
-        def response(url):
+        def response(url, *, pace):
+            self.assertTrue(pace)
             args = parse_qs(urlparse(url).query)
             return linkedin_card() if args['start'] == ['0'] else '<!---->'
         with patch.object(monitor, 'get_html', side_effect=response) as fetch:

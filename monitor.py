@@ -2022,13 +2022,36 @@ def format_email_subject(new_jobs, browser_bot=False):
     count = len(new_jobs)
     noun = "internship" if count == 1 else "internships"
     subject = f"{names} — {count} new {noun}" if names else f"{count} new {noun}"
+    if any(is_fpga_or_verification_job(job) for job in new_jobs):
+        subject = "[FPGA / Verification] " + subject
     return subject + (" (browser bot)" if browser_bot else "")
+
+
+def is_fpga_or_verification_job(job):
+    keywords = (
+        "fpga", "fpgas", "field programmable gate array", "rtl", "hdl", "vhdl",
+        "verilog", "systemverilog", "uvm", "dft", "logic synthesis",
+        "verification", "silicon validation", "digital design", "digital logic",
+    )
+    title = re.sub(r"[-‐‑–]", " ", job.get("title", ""))
+    return any(has_keyword(title, keyword) for keyword in keywords)
 
 
 def format_email_body(new_jobs, errors):
     count = len(new_jobs)
     lines = [f"{count} new {'job' if count == 1 else 'jobs'} found!", ""]
     priority_order = {"high": 0, "medium": 1, "low": 2}
+
+    highlighted = sorted(
+        (job for job in new_jobs if is_fpga_or_verification_job(job)),
+        key=lambda job: (job["company"].casefold(), job["title"].casefold()),
+    )
+    if highlighted:
+        lines.append(f"FPGA / verification — {len(highlighted)}")
+        for job in highlighted:
+            lines.append(f"- {job['company']} — {job['title']}")
+            lines.append(f"  {job['url']}")
+        lines.append("")
 
     for company, jobs in group_email_jobs(new_jobs):
         lines.append(company)
