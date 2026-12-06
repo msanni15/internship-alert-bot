@@ -450,7 +450,7 @@
   "LinkedIn": {
     "date": "2026-12-05",
     "today_max_jobs": 20,
-    "today_last_error": null,
+    "today_last_error": "LinkedIn: LinkedIn pagination repeated job IDs",
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -745,7 +745,7 @@
   },
   "Snowflake": {
     "date": "2026-12-05",
-    "today_max_jobs": 398,
+    "today_max_jobs": 399,
     "today_last_error": null,
     "historical_max_jobs": 402,
     "consecutive_bad_days": 0,
@@ -1298,7 +1298,7 @@
   "Lattice Semiconductor": {
     "date": "2026-12-05",
     "today_max_jobs": 40,
-    "today_last_error": null,
+    "today_last_error": "Lattice Semiconductor: 429 Client Error: Too Many Requests for url: https://latticesemi.wd5.myworkdayjobs.com/wday/cxs/latticesemi/latticesemiconductorscareers/jobs",
     "historical_max_jobs": 80,
     "consecutive_bad_days": 0,
     "alerted": false
