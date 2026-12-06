@@ -1,0 +1,11 @@
+---
+name: internship-alert-bot
+description: Diagnose missed internship emails, audit listing sources, and maintain the internship-alert-bot watchlists and filters in this repository.
+---
+
+- Check `companies.csv` and `companies_browser.csv` for employer aliases before declaring an employer missing or adding it. A `custom/manual` row is a placeholder. Check for coverage in the other workflow.
+- Start a health check with existing workflow logs and `company_health.json`. Reading logs uses no Actions minutes. For a fresh local API check, run `DRY_RUN=true TARGET_COMPANIES='Rivian,Lightmatter' python monitor.py`. If the checkout predates `TARGET_COMPANIES`, use `TEST_COMPANY` for one employer. For a browser source, run `DRY_RUN=true TEST_COMPANY=qualcomm python monitor_browser.py` in an environment with Playwright. Use the repo's virtual environment when available. A dry run prints results without sending email or saving state. Use local verification by default to conserve Actions minutes. Only dispatch GitHub Actions when requested.
+- For a missed alert, use the official URL or requisition ID to find the employer, source, fetch result, and matching entries in both seen-jobs files. Reproduce `is_relevant_job` with the normalized title, location, posting date, and internship metadata. For API alerts, consider application-link validation as well. Report which step excluded the job if the evidence establishes that. A current reproduction cannot prove what happened on a past run, and a seen record cannot prove delivery to the inbox.
+- Verify any replacement source against the employer's official careers site and the bot's actual fetcher. Preserve job IDs for the same requisitions. Distinguish a rate-limited fetch, cooldown deferral, partial results, an explicit empty board, and a stale endpoint. A successful first page confirms access, while pagination determines coverage.
+- For a filter change, check matching and excluded examples through the shared filter. Preserve US and Canadian options on multi-location listings. Run `python -m unittest discover -s tests` when the checkout includes the tests.
+- In your result, distinguish a local edit from a push, a configured board from a verified fetch, and a discovered job from a sent alert. Before a deployment, account for scheduled runs committing state to `main`.

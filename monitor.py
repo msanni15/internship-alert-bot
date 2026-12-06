@@ -314,15 +314,21 @@ def get_json(url, params=None, timeout=45, attempts=3):
 
 REQUEST_INTERVAL_SECONDS = 1
 DEFAULT_RATE_LIMIT_COOLDOWN_SECONDS = 900
+WORKDAY_RATE_LIMIT_COOLDOWN_SECONDS = 6 * 60 * 60
+RATE_LIMIT_STATE_KEY = "_rate_limit_cooldowns"
 request_locks = {}
 next_request_at = {}
 rate_limited_until = {}
 
 
-def rate_limit_delay(response):
+class RateLimitDeferred(requests.exceptions.HTTPError):
+    pass
+
+
+def rate_limit_delay(response, default=DEFAULT_RATE_LIMIT_COOLDOWN_SECONDS):
     retry_after = response.headers.get("Retry-After", "").strip()
     if not retry_after:
-        return DEFAULT_RATE_LIMIT_COOLDOWN_SECONDS
+        return default
     if retry_after.isascii() and retry_after.isdecimal():
         return int(retry_after)
     try:
@@ -331,18 +337,17 @@ def rate_limit_delay(response):
             retry_at = retry_at.replace(tzinfo=timezone.utc)
         return max(0, (retry_at - datetime.now(timezone.utc)).total_seconds())
     except (TypeError, ValueError, OverflowError):
-        return DEFAULT_RATE_LIMIT_COOLDOWN_SECONDS
+        return default
 
 
 def paced_request(send, url, **kwargs):
     host = urlparse(url).hostname
     with request_locks.setdefault(host, threading.Lock()):
         now = time.monotonic()
-        cooldown_until, previous_response = rate_limited_until.get(host, (0, None))
-        if now < cooldown_until:
-            raise requests.exceptions.HTTPError(
-                f"Request deferred for {host} after HTTP 429", response=previous_response
-            )
+        cooldown_until = rate_limited_until.get(host, 0)
+        if time.time() < cooldown_until:
+            retry_at = datetime.fromtimestamp(cooldown_until, timezone.utc).isoformat(timespec="seconds")
+            raise RateLimitDeferred(f"Deferred after HTTP 429 until {retry_at}")
         delay = next_request_at.get(host, 0) - now
         if delay > 0:
             time.sleep(delay)
@@ -350,9 +355,13 @@ def paced_request(send, url, **kwargs):
         now = time.monotonic()
         next_request_at[host] = now + REQUEST_INTERVAL_SECONDS
         if response.status_code == 429:
-            rate_limited_until[host] = (
-                now + max(REQUEST_INTERVAL_SECONDS, rate_limit_delay(response)), response
+            default = (
+                WORKDAY_RATE_LIMIT_COOLDOWN_SECONDS
+                if host.endswith(".myworkdayjobs.com")
+                else DEFAULT_RATE_LIMIT_COOLDOWN_SECONDS
             )
+            delay = max(REQUEST_INTERVAL_SECONDS, rate_limit_delay(response, default))
+            rate_limited_until[host] = time.time() + delay
         return response
 
 
@@ -796,10 +805,11 @@ def fetch_lever_jobs(company, token):
     return clean_jobs
 
 
-def fetch_ashby_jobs(company, token):
+def fetch_ashby_jobs(company, token, *, attempts=3):
     url = f"https://api.ashbyhq.com/posting-api/job-board/{token}"
     data = get_json(
         url,
+        attempts=attempts,
         params={
             "includeCompensation": "true",
         },
@@ -830,6 +840,21 @@ def fetch_ashby_jobs(company, token):
         )
 
     return clean_jobs
+
+
+def fetch_cursor_jobs(company, token):
+    try:
+        return fetch_ashby_jobs(company, token, attempts=1)
+    except requests.exceptions.HTTPError as error:
+        if error.response is None or error.response.status_code != 404:
+            raise
+        soup = BeautifulSoup(get_html("https://cursor.com/careers", timeout=10), "html.parser")
+        open_roles = soup.find("h2", string=lambda value: value and value.strip() == "Open roles")
+        empty_board = soup.find("p", string=lambda value: value and value.strip() == "No open positions at this time.")
+        if open_roles and empty_board:
+            print(f"{company}: official careers page reports zero open positions")
+            return []
+        raise ValueError("Cursor Ashby board returned HTTP 404 and official listings could not be read") from error
 
 
 def get_workday_api_url(token):
@@ -901,7 +926,10 @@ def fetch_workday_jobs(company, token):
             try:
                 data = fetch_workday_page(api_url, search_term, limit, offset)
             except requests.exceptions.HTTPError as error:
-                if clean_jobs and error.response is not None and error.response.status_code == 429:
+                if clean_jobs and (
+                    isinstance(error, RateLimitDeferred)
+                    or (error.response is not None and error.response.status_code == 429)
+                ):
                     print(f"{company}: Workday rate limit reached; keeping collected jobs")
                     return clean_jobs
                 raise
@@ -1737,6 +1765,7 @@ FETCHERS = {
     "greenhouse": fetch_greenhouse_jobs,
     "lever": fetch_lever_jobs,
     "ashby": fetch_ashby_jobs,
+    "custom/cursor": fetch_cursor_jobs,
     "workday": fetch_workday_jobs,
     "custom/boston-dynamics": fetch_boston_dynamics_jobs,
     "custom/snap": fetch_snap_jobs,
@@ -1837,6 +1866,10 @@ def find_new_jobs(companies, seen_jobs):
     for row, jobs, error in fetch_results:
         company = row.get("company", "").strip()
         priority = row.get("priority", "").strip().lower()
+
+        if isinstance(error, RateLimitDeferred):
+            print(f"{company}: {error}")
+            continue
 
         if error is not None:
             error_message = f"{company}: {error}"
@@ -2134,6 +2167,12 @@ def main():
     daily_state = load_daily_state()
     today_state = get_today_state(daily_state)
     company_health = load_company_health()
+    rate_limited_until.clear()
+    rate_limited_until.update({
+        host: until
+        for host, until in company_health.get(RATE_LIMIT_STATE_KEY, {}).items()
+        if until > time.time()
+    })
 
     new_jobs, errors, stats, company_results = find_new_jobs(companies, seen_jobs)
 
@@ -2194,6 +2233,12 @@ def main():
     else:
         save_seen_jobs(seen_jobs)
         save_daily_state(daily_state)
+        if rate_limited_until:
+            company_health[RATE_LIMIT_STATE_KEY] = {
+                host: until for host, until in rate_limited_until.items() if until > time.time()
+            }
+        else:
+            company_health.pop(RATE_LIMIT_STATE_KEY, None)
         save_company_health(company_health)
 
 

@@ -45,7 +45,7 @@ Scale AI,greenhouse,scaleai,Low
 OpenAI,ashby,openai,High
 Anthropic,greenhouse,anthropic,High
 Perplexity,ashby,perplexity,High
-Cursor / Anysphere,ashby,cursor,High
+Cursor / Anysphere,custom/cursor,cursor,High
 Applied Intuition,ashby,applied,Low
 Figma,greenhouse,figma,Medium
 Notion,ashby,notion,Medium
