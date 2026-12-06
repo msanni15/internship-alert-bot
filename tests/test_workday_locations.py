@@ -59,3 +59,35 @@ class WorkdayLocationTests(unittest.TestCase):
         job = self.fetch_job("/job/China-Market-FPGA-Intern", None)
         self.assertEqual(job["location"], "")
         self.assertTrue(monitor.is_relevant_job(job)[0])
+
+    def test_foreign_url_wins_over_unspecified_remote_location(self):
+        job = self.fetch_job("/job/China-Shenzhen/FPGA-Intern", "Remote")
+        self.assertFalse(monitor.is_relevant_job(job)[0])
+
+    def test_unknown_location_without_foreign_evidence_is_eligible(self):
+        job = self.fetch_job("/job/FPGA-Intern", "Multiple Locations", details=requests.Timeout())
+        self.assertTrue(monitor.is_relevant_job(job)[0])
+
+    def test_unknown_options_do_not_override_a_foreign_location(self):
+        for location in ("China | Remote", "Yerevan; 2 Locations", "Hanoi / Remote"):
+            with self.subTest(location=location):
+                job = self.fetch_job("/job/FPGA-Intern", location)
+                self.assertFalse(monitor.is_relevant_job(job)[0])
+
+
+class ApplicationLinkTests(unittest.TestCase):
+    def test_inconclusive_http_status_keeps_the_link(self):
+        for status in (200, 401, 403, 429, 500, 503):
+            with self.subTest(status=status), patch.object(requests, "get") as get:
+                get.return_value.status_code = status
+                self.assertTrue(monitor.is_url_healthy("https://example.com/job"))
+
+    def test_confirmed_missing_http_status_excludes_the_link(self):
+        for status in (404, 410):
+            with self.subTest(status=status), patch.object(requests, "get") as get:
+                get.return_value.status_code = status
+                self.assertFalse(monitor.is_url_healthy("https://example.com/job"))
+
+    def test_timeout_keeps_the_link(self):
+        with patch.object(requests, "get", side_effect=requests.Timeout):
+            self.assertTrue(monitor.is_url_healthy("https://example.com/job"))

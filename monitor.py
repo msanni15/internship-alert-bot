@@ -400,7 +400,9 @@ def is_url_healthy(url, timeout=10):
         paced = host.endswith(".myworkdayjobs.com") or host == "www.linkedin.com"
         response = paced_request(requests.get, url, **options) if paced else requests.get(url, **options)
         response.close()
-        return response.status_code < 400 or response.status_code == 429
+        # Access restrictions and service errors leave the application link
+        # unverified. Only a missing or removed posting is conclusive.
+        return response.status_code not in {404, 410}
     except requests.exceptions.RequestException:
         # A failed check (timeout, DNS blip, connection reset) isn't proof
         # the link is broken - fail open rather than silently dropping a
@@ -475,21 +477,47 @@ def fetch_workday_page(api_url, search_term, limit, offset):
     raise last_error
 
 
-def has_blocked_international_location(location):
-    if not location:
-        return False
+US_CANADA_COUNTRY_PATTERN = re.compile(r"\b(?:united states|u\.?s\.?a?|canada)\b", re.IGNORECASE)
+US_CANADA_REGION_PATTERN = re.compile(
+    r",\s*(?:AL|AK|AZ|AR|CA|CO|CT|DE|DC|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|"
+    r"MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|"
+    r"WI|WY|AB|BC|MB|NB|NL|NS|NT|NU|ON|PE|QC|SK|YT|"
+    r"alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|"
+    r"district of columbia|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|"
+    r"kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|"
+    r"missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|"
+    r"north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|"
+    r"south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|"
+    r"west virginia|wisconsin|wyoming|alberta|british columbia|manitoba|new brunswick|"
+    r"newfoundland and labrador|nova scotia|northwest territories|nunavut|ontario|"
+    r"prince edward island|québec|quebec|saskatchewan|yukon)\s*$",
+    re.IGNORECASE,
+)
 
-    segments = [segment.strip() for segment in re.split(r"[|;\n]", location) if segment.strip()]
 
-    def is_blocked(segment):
-        if re.fullmatch(r"Paris,?\s+(?:TX|Texas|ON|Ontario)(?:,\s*(?:US|USA|Canada))?", segment, re.I):
-            return False
-        country_code = re.search(r"(?:^FR\s*[-–,]|[,/]\s*FR$|\(FR\)$|^FR$)", segment, re.I)
-        return bool(country_code) or any(
+def has_blocked_international_location(location, *, url_location=""):
+    segments = [
+        segment.strip()
+        for segment in re.split(r"[|;\n]|\s+/\s+", location or "")
+        if segment.strip()
+    ]
+    foreign_location_found = False
+    for segment in [*segments, url_location]:
+        if US_CANADA_COUNTRY_PATTERN.search(segment) or re.fullmatch(
+            r"Paris,?\s+(?:TX|Texas|ON|Ontario)", segment, re.IGNORECASE
+        ):
+            if segment in segments:
+                return False
+            continue
+        france_code = re.search(r"(?:^FR\s*[-–,]|[,/]\s*FR$|\(FR\)$|^FR$)", segment, re.IGNORECASE)
+        foreign = bool(france_code) or any(
             has_keyword(segment, keyword) for keyword in BLOCKED_INTERNATIONAL_LOCATION_KEYWORDS
         )
-
-    return bool(segments) and all(is_blocked(segment) for segment in segments)
+        if foreign:
+            foreign_location_found = True
+        elif segment in segments and US_CANADA_REGION_PATTERN.search(segment):
+            return False
+    return foreign_location_found
 
 
 def parse_relative_days_ago(text):
@@ -1010,8 +1038,10 @@ def fetch_workday_jobs(company, token):
                     except requests.exceptions.RequestException:
                         pass
 
+                url_location = workday_location_from_url(job_url)
+                workday_job["url_location"] = url_location
                 if is_workday_location_placeholder(workday_job["location"]):
-                    workday_job["location"] = workday_location_from_url(job_url) or location
+                    workday_job["location"] = url_location or location
 
                 clean_jobs.append(workday_job)
 
@@ -1870,7 +1900,7 @@ def is_relevant_job(job):
     ):
         return False, []
 
-    if has_blocked_international_location(location):
+    if has_blocked_international_location(location, url_location=job.get("url_location", "")):
         return False, []
 
     if not is_recent_enough(job):
