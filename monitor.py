@@ -913,16 +913,18 @@ def workday_location_from_url(job_url):
     return ""
 
 
-def resolve_workday_locations(api_url, external_path):
-    # The search API collapses multi-location postings into a bare "N Locations"
-    # placeholder with no names. The per-job detail endpoint has the real list.
+def get_workday_job_info(api_url, external_path):
     if external_path.startswith(("http://", "https://")):
         external_path = "/job/" + urlparse(external_path).path.partition("/job/")[2]
     detail_url = api_url.removesuffix("/jobs") + external_path
     response = paced_request(requests.get, detail_url, headers=REQUEST_HEADERS, timeout=5)
     response.raise_for_status()
-    data = response.json()
-    info = data.get("jobPostingInfo", {})
+    return response.json().get("jobPostingInfo", {})
+
+
+def resolve_workday_locations(api_url, external_path):
+    # The detail endpoint expands the search API's "N Locations" placeholder.
+    info = get_workday_job_info(api_url, external_path)
     locations = [info.get("location", "")] + (info.get("additionalLocations") or [])
 
     return " | ".join(location for location in locations if location)
@@ -1836,11 +1838,36 @@ def fetch_jobs_for_company(row):
     return fetcher(company, token)
 
 
+def requires_graduate_degree(description):
+    soup = BeautifulSoup(description or "", "html.parser")
+    qualifications = soup.find_all(["li", "p"]) or [soup]
+    for item in qualifications:
+        text = item.get_text(" ", strip=True).casefold()
+        requirement = re.match(
+            r"^(?:(?:candidates?|applicants?)\s+)?must\s+"
+            r"(?:be (?:currently )?(?:pursuing|enrolled in|working towards?)|hold|have)\s+"
+            r"(?:an?\s+)?(?:master(?:'s|’s|s)?|ph\.?d\.?|doctorate)\b",
+            text,
+        )
+        if requirement and not re.search(
+            r"\b(?:bachelor(?:'s|’s|s)?|undergraduate|b\.?s\.?|b\.?a\.?|equivalent experience)\b", text
+        ):
+            return True
+    return False
+
+
 def is_relevant_job(job):
     title = job.get("title", "").lower()
     location = job.get("location", "")
 
     if any(has_keyword(title, keyword) for keyword in BLOCKED_TITLE_KEYWORDS):
+        return False, []
+
+    # Intel confirmed this requisition requires graduate enrollment, even
+    # though its title omits the degree level and details can return HTTP 429.
+    if job.get("company") == "Intel" and any(
+        has_keyword(job.get(field), "JR0287640") for field in ("id", "url")
+    ):
         return False, []
 
     if has_blocked_international_location(location):
@@ -1936,6 +1963,17 @@ def find_new_jobs(companies, seen_jobs):
 
             if seen_key in seen_jobs:
                 continue
+
+            if company == "Intel" and job["source"] == "workday":
+                api_url, _, _ = get_workday_api_url(job["token"])
+                try:
+                    info = get_workday_job_info(api_url, job["id"])
+                except requests.exceptions.RequestException:
+                    info = {}
+                if requires_graduate_degree(info.get("jobDescription")):
+                    stats["relevant_jobs_found"] -= 1
+                    print(f"GRADUATE ONLY (skipping): {company} - {job['title']}")
+                    continue
 
             if not is_url_healthy(job.get("url", "")):
                 # Deliberately not marked as seen - if this was a transient

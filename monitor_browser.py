@@ -452,6 +452,20 @@ def fetch_deshaw_jobs(page, company, token):
     return clean_jobs
 
 
+def dismiss_eightfold_cookie_banner(page):
+    banner = page.locator("#onetrust-banner-sdk")
+    if not banner.is_visible():
+        return
+
+    reject = banner.locator("#onetrust-reject-all-handler")
+    if reject.is_visible():
+        reject.click(timeout=5000)
+    else:
+        banner.locator("#onetrust-pc-btn-handler").click(timeout=5000)
+        page.locator("#onetrust-consent-sdk .save-preference-btn-handler").click(timeout=5000)
+    banner.wait_for(state="hidden", timeout=5000)
+
+
 def fetch_eightfold_browser_jobs(page, company, token):
     # Covers Microsoft, Qualcomm, and Micron - all three run the identical
     # Eightfold-hosted card template (title / location / [tag] / posted-date),
@@ -464,6 +478,7 @@ def fetch_eightfold_browser_jobs(page, company, token):
         url = f"{token}?query={search_term}"
         goto_checked(page, url)
         page.wait_for_timeout(2500)
+        dismiss_eightfold_cookie_banner(page)
 
         while True:
             if time.monotonic() - start_time > BROWSER_TIME_BUDGET_SECONDS:
@@ -507,7 +522,8 @@ def fetch_eightfold_browser_jobs(page, company, token):
             if is_disabled or not new_this_page:
                 break
 
-            next_button.click()
+            dismiss_eightfold_cookie_banner(page)
+            next_button.click(timeout=5000)
             page.wait_for_timeout(2000)
 
     return clean_jobs
