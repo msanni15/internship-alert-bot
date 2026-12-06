@@ -202,7 +202,7 @@
   "NVIDIA": {
     "date": "2026-12-05",
     "today_max_jobs": 60,
-    "today_last_error": null,
+    "today_last_error": "NVIDIA: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
     "historical_max_jobs": 440,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -1306,16 +1306,16 @@
   "Microchip Technology": {
     "date": "2026-12-05",
     "today_max_jobs": 40,
-    "today_last_error": null,
+    "today_last_error": "Microchip Technology: 429 Client Error: Too Many Requests for url: https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs",
     "historical_max_jobs": 80,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Synopsys": {
     "date": "2026-12-05",
-    "today_max_jobs": 30,
+    "today_max_jobs": 31,
     "today_last_error": null,
-    "historical_max_jobs": 30,
+    "historical_max_jobs": 31,
     "consecutive_bad_days": 0,
     "alerted": false
   }
