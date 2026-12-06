@@ -9,7 +9,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from email.mime.text import MIMEText
 from email.utils import parsedate_to_datetime
-from urllib.parse import parse_qs, urlencode, urljoin, urlparse
+from urllib.parse import parse_qs, unquote, urlencode, urljoin, urlparse
 from zoneinfo import ZoneInfo
 
 import requests
@@ -184,6 +184,12 @@ BLOCKED_INTERNATIONAL_LOCATION_KEYWORDS = [
     "china",
     "shanghai",
     "beijing",
+    "chengdu",
+    "guangzhou",
+    "hangzhou",
+    "nanjing",
+    "suzhou",
+    "wuhan",
     "taiwan",
     "taipei",
     "israel",
@@ -209,6 +215,9 @@ BLOCKED_INTERNATIONAL_LOCATION_KEYWORDS = [
     "penang",
     "kuala lumpur",
     "vietnam",
+    "hanoi",
+    "ho chi minh",
+    "da nang",
     "philippines",
     "manila",
     "thailand",
@@ -883,12 +892,32 @@ def get_workday_api_url(token):
     return f"https://{host}/wday/cxs/{tenant}/{site}/jobs", host, site
 
 
-AMBIGUOUS_WORKDAY_LOCATION_PATTERN = re.compile(r"^\d+\s+locations?$", re.IGNORECASE)
+AMBIGUOUS_WORKDAY_LOCATION_PATTERN = re.compile(
+    r"(?:\d+|multiple|several)\s+locations?", re.IGNORECASE
+)
+
+
+def is_workday_location_placeholder(location):
+    return not location.strip() or bool(
+        AMBIGUOUS_WORKDAY_LOCATION_PATTERN.fullmatch(location.strip(" ()"))
+    )
+
+
+def workday_location_from_url(job_url):
+    # Workday can use /job/title or /job/location/title. Only the latter
+    # provides a location, so a country in the role title never affects filtering.
+    job_path = urlparse(job_url).path.partition("/job/")[2]
+    parts = job_path.strip("/").split("/")
+    if len(parts) == 2:
+        return re.sub(r"-+", " ", unquote(parts[0])).strip()
+    return ""
 
 
 def resolve_workday_locations(api_url, external_path):
     # The search API collapses multi-location postings into a bare "N Locations"
     # placeholder with no names. The per-job detail endpoint has the real list.
+    if external_path.startswith(("http://", "https://")):
+        external_path = "/job/" + urlparse(external_path).path.partition("/job/")[2]
     detail_url = api_url.removesuffix("/jobs") + external_path
     response = paced_request(requests.get, detail_url, headers=REQUEST_HEADERS, timeout=5)
     response.raise_for_status()
@@ -960,21 +989,27 @@ def fetch_workday_jobs(company, token):
                     job_id=external_path or job_url or title,
                     updated_at=job.get("postedOn", ""),
                     url=job_url,
-                    location=job.get("locationsText", ""),
+                    location=job.get("locationsText") or "",
                 )
                 location = workday_job["location"]
                 if (
                     can_resolve_locations
-                    and AMBIGUOUS_WORKDAY_LOCATION_PATTERN.match(location.strip())
+                    and external_path
+                    and is_workday_location_placeholder(location)
                     and is_relevant_job(workday_job)[0]
                 ):
                     try:
                         workday_job["location"] = resolve_workday_locations(api_url, external_path) or location
                     except requests.exceptions.HTTPError as error:
-                        if error.response is not None and error.response.status_code == 429:
+                        if isinstance(error, RateLimitDeferred) or (
+                            error.response is not None and error.response.status_code == 429
+                        ):
                             can_resolve_locations = False
                     except requests.exceptions.RequestException:
                         pass
+
+                if is_workday_location_placeholder(workday_job["location"]):
+                    workday_job["location"] = workday_location_from_url(job_url) or location
 
                 clean_jobs.append(workday_job)
 
