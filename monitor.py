@@ -149,8 +149,19 @@ BLOCKED_INTERNATIONAL_LOCATION_KEYWORDS = [
     "germany",
     "berlin",
     "munich",
+    "armenia",
+    "yerevan",
+    "erevan",
     "france",
     "paris",
+    "grenoble",
+    "sophia antipolis",
+    "sophia-antipolis",
+    "toulouse",
+    "villeurbanne",
+    "montbonnot",
+    "lyon",
+    "rennes",
     "netherlands",
     "amsterdam",
     "ireland",
@@ -450,15 +461,17 @@ def has_blocked_international_location(location):
     if not location:
         return False
 
-    # Multi-location postings are joined with "|" (see fetch_workday_job_locations).
-    # Only block if every listed location is international - a US/Canada option
-    # anywhere in the list means the role is still open to us.
-    segments = location.split("|") if "|" in location else [location]
+    segments = [segment.strip() for segment in re.split(r"[|;\n]", location) if segment.strip()]
 
-    return all(
-        any(has_keyword(segment, keyword) for keyword in BLOCKED_INTERNATIONAL_LOCATION_KEYWORDS)
-        for segment in segments
-    )
+    def is_blocked(segment):
+        if re.fullmatch(r"Paris,?\s+(?:TX|Texas|ON|Ontario)(?:,\s*(?:US|USA|Canada))?", segment, re.I):
+            return False
+        country_code = re.search(r"(?:^FR\s*[-–,]|[,/]\s*FR$|\(FR\)$|^FR$)", segment, re.I)
+        return bool(country_code) or any(
+            has_keyword(segment, keyword) for keyword in BLOCKED_INTERNATIONAL_LOCATION_KEYWORDS
+        )
+
+    return bool(segments) and all(is_blocked(segment) for segment in segments)
 
 
 def parse_relative_days_ago(text):
