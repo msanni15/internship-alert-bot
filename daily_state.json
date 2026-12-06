@@ -658,5 +658,9 @@
   "2026-12-05": {
     "new_jobs_found": 5,
     "daily_summary_sent": false
+  },
+  "2026-12-06": {
+    "new_jobs_found": 0,
+    "daily_summary_sent": false
   }
 }
