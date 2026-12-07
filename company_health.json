@@ -210,7 +210,7 @@
   "Intel": {
     "date": "2026-12-06",
     "today_max_jobs": 20,
-    "today_last_error": null,
+    "today_last_error": "Intel: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
     "historical_max_jobs": 534,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -218,7 +218,7 @@
   "Broadcom": {
     "date": "2026-12-06",
     "today_max_jobs": 20,
-    "today_last_error": null,
+    "today_last_error": "Broadcom: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
     "historical_max_jobs": 412,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -226,7 +226,7 @@
   "Marvell": {
     "date": "2026-12-06",
     "today_max_jobs": 20,
-    "today_last_error": null,
+    "today_last_error": "Marvell: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
     "historical_max_jobs": 471,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -265,7 +265,7 @@
   },
   "Amazon": {
     "date": "2026-12-06",
-    "today_max_jobs": 2070,
+    "today_max_jobs": 2075,
     "today_last_error": null,
     "historical_max_jobs": 2133,
     "consecutive_bad_days": 0,
@@ -289,7 +289,7 @@
   },
   "Stripe": {
     "date": "2026-12-06",
-    "today_max_jobs": 750,
+    "today_max_jobs": 751,
     "today_last_error": null,
     "historical_max_jobs": 793,
     "consecutive_bad_days": 0,
@@ -370,7 +370,7 @@
   "Cursor / Anysphere": {
     "date": "2026-12-06",
     "today_max_jobs": 0,
-    "today_last_error": "Cursor / Anysphere: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true",
+    "today_last_error": null,
     "historical_max_jobs": 137,
     "consecutive_bad_days": 5,
     "alerted": true
@@ -449,8 +449,8 @@
   },
   "LinkedIn": {
     "date": "2026-12-06",
-    "today_max_jobs": 0,
-    "today_last_error": "LinkedIn: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?f_C=1337&keywords=intern&location=United+States&start=0",
+    "today_max_jobs": 4,
+    "today_last_error": null,
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -1318,5 +1318,16 @@
     "historical_max_jobs": 31,
     "consecutive_bad_days": 0,
     "alerted": false
+  },
+  "_rate_limit_cooldowns": {
+    "broadcom.wd1.myworkdayjobs.com": 1796624700.400341,
+    "intel.wd1.myworkdayjobs.com": 1796624700.4017859,
+    "nvidia.wd5.myworkdayjobs.com": 1796624700.405185,
+    "marvell.wd1.myworkdayjobs.com": 1796624700.4826572,
+    "cadence.wd1.myworkdayjobs.com": 1796624702.7655396,
+    "www.linkedin.com": 1796604003.6079793,
+    "altera.wd1.myworkdayjobs.com": 1796624703.6861875,
+    "latticesemi.wd5.myworkdayjobs.com": 1796624703.7431903,
+    "microchiphr.wd5.myworkdayjobs.com": 1796624703.7561889
   }
 }
