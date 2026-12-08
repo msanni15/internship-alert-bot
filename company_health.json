@@ -49,7 +49,7 @@
   },
   "IMC": {
     "date": "2026-12-08",
-    "today_max_jobs": 139,
+    "today_max_jobs": 141,
     "today_last_error": null,
     "historical_max_jobs": 177,
     "consecutive_bad_days": 0,
@@ -81,7 +81,7 @@
   },
   "Tower Research": {
     "date": "2026-12-08",
-    "today_max_jobs": 90,
+    "today_max_jobs": 92,
     "today_last_error": null,
     "historical_max_jobs": 101,
     "consecutive_bad_days": 0,
@@ -121,7 +121,7 @@
   },
   "Millennium": {
     "date": "2026-12-08",
-    "today_max_jobs": 116,
+    "today_max_jobs": 118,
     "today_last_error": null,
     "historical_max_jobs": 132,
     "consecutive_bad_days": 0,
@@ -177,7 +177,7 @@
   },
   "Old Mission": {
     "date": "2026-12-08",
-    "today_max_jobs": 37,
+    "today_max_jobs": 38,
     "today_last_error": null,
     "historical_max_jobs": 43,
     "consecutive_bad_days": 0,
@@ -257,7 +257,7 @@
   },
   "Google": {
     "date": "2026-12-08",
-    "today_max_jobs": 31,
+    "today_max_jobs": 34,
     "today_last_error": null,
     "historical_max_jobs": 39,
     "consecutive_bad_days": 0,
@@ -265,7 +265,7 @@
   },
   "Amazon": {
     "date": "2026-12-08",
-    "today_max_jobs": 2073,
+    "today_max_jobs": 2078,
     "today_last_error": null,
     "historical_max_jobs": 2133,
     "consecutive_bad_days": 0,
@@ -273,7 +273,7 @@
   },
   "Roblox": {
     "date": "2026-12-08",
-    "today_max_jobs": 258,
+    "today_max_jobs": 259,
     "today_last_error": null,
     "historical_max_jobs": 277,
     "consecutive_bad_days": 0,
@@ -313,7 +313,7 @@
   },
   "DoorDash": {
     "date": "2026-12-08",
-    "today_max_jobs": 400,
+    "today_max_jobs": 403,
     "today_last_error": null,
     "historical_max_jobs": 475,
     "consecutive_bad_days": 0,
@@ -329,7 +329,7 @@
   },
   "Snap": {
     "date": "2026-12-08",
-    "today_max_jobs": 201,
+    "today_max_jobs": 204,
     "today_last_error": null,
     "historical_max_jobs": 221,
     "consecutive_bad_days": 0,
@@ -337,7 +337,7 @@
   },
   "Scale AI": {
     "date": "2026-12-08",
-    "today_max_jobs": 159,
+    "today_max_jobs": 161,
     "today_last_error": null,
     "historical_max_jobs": 228,
     "consecutive_bad_days": 0,
@@ -361,7 +361,7 @@
   },
   "Perplexity": {
     "date": "2026-12-08",
-    "today_max_jobs": 145,
+    "today_max_jobs": 146,
     "today_last_error": null,
     "historical_max_jobs": 151,
     "consecutive_bad_days": 0,
@@ -385,7 +385,7 @@
   },
   "Figma": {
     "date": "2026-12-08",
-    "today_max_jobs": 137,
+    "today_max_jobs": 141,
     "today_last_error": null,
     "historical_max_jobs": 177,
     "consecutive_bad_days": 0,
@@ -401,7 +401,7 @@
   },
   "Ramp": {
     "date": "2026-12-08",
-    "today_max_jobs": 185,
+    "today_max_jobs": 187,
     "today_last_error": null,
     "historical_max_jobs": 187,
     "consecutive_bad_days": 0,
@@ -425,7 +425,7 @@
   },
   "Robinhood": {
     "date": "2026-12-08",
-    "today_max_jobs": 178,
+    "today_max_jobs": 179,
     "today_last_error": null,
     "historical_max_jobs": 182,
     "consecutive_bad_days": 0,
@@ -433,7 +433,7 @@
   },
   "Coinbase": {
     "date": "2026-12-08",
-    "today_max_jobs": 253,
+    "today_max_jobs": 255,
     "today_last_error": null,
     "historical_max_jobs": 286,
     "consecutive_bad_days": 0,
@@ -457,15 +457,15 @@
   },
   "1X": {
     "date": "2026-12-08",
-    "today_max_jobs": 121,
+    "today_max_jobs": 123,
     "today_last_error": null,
-    "historical_max_jobs": 121,
+    "historical_max_jobs": 123,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Waymo": {
     "date": "2026-12-08",
-    "today_max_jobs": 330,
+    "today_max_jobs": 332,
     "today_last_error": null,
     "historical_max_jobs": 400,
     "consecutive_bad_days": 0,
@@ -473,7 +473,7 @@
   },
   "Zoox": {
     "date": "2026-12-08",
-    "today_max_jobs": 247,
+    "today_max_jobs": 249,
     "today_last_error": null,
     "historical_max_jobs": 249,
     "consecutive_bad_days": 0,
@@ -481,7 +481,7 @@
   },
   "Nuro": {
     "date": "2026-12-08",
-    "today_max_jobs": 90,
+    "today_max_jobs": 92,
     "today_last_error": null,
     "historical_max_jobs": 111,
     "consecutive_bad_days": 0,
@@ -489,7 +489,7 @@
   },
   "Aurora": {
     "date": "2026-12-08",
-    "today_max_jobs": 75,
+    "today_max_jobs": 78,
     "today_last_error": null,
     "historical_max_jobs": 106,
     "consecutive_bad_days": 0,
@@ -497,7 +497,7 @@
   },
   "Skydio": {
     "date": "2026-12-08",
-    "today_max_jobs": 184,
+    "today_max_jobs": 185,
     "today_last_error": null,
     "historical_max_jobs": 196,
     "consecutive_bad_days": 0,
@@ -505,7 +505,7 @@
   },
   "Zipline": {
     "date": "2026-12-08",
-    "today_max_jobs": 293,
+    "today_max_jobs": 296,
     "today_last_error": null,
     "historical_max_jobs": 362,
     "consecutive_bad_days": 0,
@@ -529,7 +529,7 @@
   },
   "Boston Dynamics": {
     "date": "2026-12-08",
-    "today_max_jobs": 89,
+    "today_max_jobs": 91,
     "today_last_error": null,
     "historical_max_jobs": 92,
     "consecutive_bad_days": 0,
@@ -585,7 +585,7 @@
   },
   "Hermeus": {
     "date": "2026-12-08",
-    "today_max_jobs": 79,
+    "today_max_jobs": 80,
     "today_last_error": null,
     "historical_max_jobs": 91,
     "consecutive_bad_days": 0,
@@ -713,15 +713,15 @@
   },
   "QRT": {
     "date": "2026-12-08",
-    "today_max_jobs": 212,
+    "today_max_jobs": 213,
     "today_last_error": null,
-    "historical_max_jobs": 212,
+    "historical_max_jobs": 213,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "CTC": {
     "date": "2026-12-08",
-    "today_max_jobs": 19,
+    "today_max_jobs": 20,
     "today_last_error": null,
     "historical_max_jobs": 26,
     "consecutive_bad_days": 0,
@@ -745,7 +745,7 @@
   },
   "Snowflake": {
     "date": "2026-12-08",
-    "today_max_jobs": 399,
+    "today_max_jobs": 402,
     "today_last_error": null,
     "historical_max_jobs": 402,
     "consecutive_bad_days": 0,
@@ -769,7 +769,7 @@
   },
   "SpaceX": {
     "date": "2026-12-08",
-    "today_max_jobs": 3377,
+    "today_max_jobs": 3394,
     "today_last_error": null,
     "historical_max_jobs": 3395,
     "consecutive_bad_days": 0,
@@ -777,7 +777,7 @@
   },
   "Rocket Lab": {
     "date": "2026-12-08",
-    "today_max_jobs": 547,
+    "today_max_jobs": 549,
     "today_last_error": null,
     "historical_max_jobs": 586,
     "consecutive_bad_days": 0,
@@ -905,9 +905,9 @@
   },
   "Path Robotics": {
     "date": "2026-12-08",
-    "today_max_jobs": 66,
+    "today_max_jobs": 72,
     "today_last_error": null,
-    "historical_max_jobs": 67,
+    "historical_max_jobs": 72,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -985,9 +985,9 @@
   },
   "Cognition": {
     "date": "2026-12-08",
-    "today_max_jobs": 126,
+    "today_max_jobs": 129,
     "today_last_error": null,
-    "historical_max_jobs": 127,
+    "historical_max_jobs": 129,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -1033,7 +1033,7 @@
   },
   "Luma AI": {
     "date": "2026-12-08",
-    "today_max_jobs": 11,
+    "today_max_jobs": 12,
     "today_last_error": null,
     "historical_max_jobs": 52,
     "consecutive_bad_days": 0,
@@ -1065,7 +1065,7 @@
   },
   "Fireworks AI": {
     "date": "2026-12-08",
-    "today_max_jobs": 103,
+    "today_max_jobs": 104,
     "today_last_error": null,
     "historical_max_jobs": 105,
     "consecutive_bad_days": 0,
@@ -1193,7 +1193,7 @@
   },
   "Intrinsic": {
     "date": "2026-12-08",
-    "today_max_jobs": 17,
+    "today_max_jobs": 18,
     "today_last_error": null,
     "historical_max_jobs": 19,
     "consecutive_bad_days": 0,
@@ -1241,23 +1241,23 @@
   },
   "Astranis": {
     "date": "2026-12-08",
-    "today_max_jobs": 164,
+    "today_max_jobs": 165,
     "today_last_error": null,
-    "historical_max_jobs": 164,
+    "historical_max_jobs": 165,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "CesiumAstro": {
     "date": "2026-12-08",
-    "today_max_jobs": 404,
+    "today_max_jobs": 414,
     "today_last_error": null,
-    "historical_max_jobs": 404,
+    "historical_max_jobs": 414,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Lightmatter": {
     "date": "2026-12-08",
-    "today_max_jobs": 83,
+    "today_max_jobs": 84,
     "today_last_error": null,
     "historical_max_jobs": 86,
     "consecutive_bad_days": 0,
@@ -1273,7 +1273,7 @@
   },
   "Keysight": {
     "date": "2026-12-08",
-    "today_max_jobs": 774,
+    "today_max_jobs": 780,
     "today_last_error": null,
     "historical_max_jobs": 786,
     "consecutive_bad_days": 0,
@@ -1281,7 +1281,7 @@
   },
   "Garmin": {
     "date": "2026-12-08",
-    "today_max_jobs": 425,
+    "today_max_jobs": 429,
     "today_last_error": null,
     "historical_max_jobs": 434,
     "consecutive_bad_days": 0,
@@ -1320,14 +1320,15 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "nvidia.wd5.myworkdayjobs.com": 1796749323.8088222,
-    "intel.wd1.myworkdayjobs.com": 1796749323.8422036,
-    "marvell.wd1.myworkdayjobs.com": 1796749323.8438869,
-    "broadcom.wd1.myworkdayjobs.com": 1796749323.8571134,
-    "cadence.wd1.myworkdayjobs.com": 1796749326.4298022,
-    "altera.wd1.myworkdayjobs.com": 1796749327.8808725,
-    "latticesemi.wd5.myworkdayjobs.com": 1796749327.9781084,
-    "microchiphr.wd5.myworkdayjobs.com": 1796749327.9942067,
-    "www.linkedin.com": 1796728628.9515207
+    "nvidia.wd5.myworkdayjobs.com": 1796794716.5691376,
+    "broadcom.wd1.myworkdayjobs.com": 1796794716.6394718,
+    "marvell.wd1.myworkdayjobs.com": 1796794716.6510205,
+    "intel.wd1.myworkdayjobs.com": 1796794716.6556091,
+    "www.linkedin.com": 1796774018.9322743,
+    "cadence.wd1.myworkdayjobs.com": 1796794719.249621,
+    "altera.wd1.myworkdayjobs.com": 1796794720.368025,
+    "microchiphr.wd5.myworkdayjobs.com": 1796794720.426836,
+    "latticesemi.wd5.myworkdayjobs.com": 1796794720.465202,
+    "bostondynamics.wd1.myworkdayjobs.com": 1796794786.039695
   }
 }
