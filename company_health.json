@@ -89,7 +89,7 @@
   },
   "Akuna Capital": {
     "date": "2026-12-09",
-    "today_max_jobs": 30,
+    "today_max_jobs": 32,
     "today_last_error": null,
     "historical_max_jobs": 42,
     "consecutive_bad_days": 0,
@@ -105,7 +105,7 @@
   },
   "Point72": {
     "date": "2026-12-09",
-    "today_max_jobs": 199,
+    "today_max_jobs": 200,
     "today_last_error": null,
     "historical_max_jobs": 239,
     "consecutive_bad_days": 0,
@@ -113,7 +113,7 @@
   },
   "AQR": {
     "date": "2026-12-09",
-    "today_max_jobs": 46,
+    "today_max_jobs": 53,
     "today_last_error": null,
     "historical_max_jobs": 57,
     "consecutive_bad_days": 0,
@@ -121,7 +121,7 @@
   },
   "Millennium": {
     "date": "2026-12-09",
-    "today_max_jobs": 118,
+    "today_max_jobs": 119,
     "today_last_error": null,
     "historical_max_jobs": 132,
     "consecutive_bad_days": 0,
@@ -185,7 +185,7 @@
   },
   "Belvedere Trading": {
     "date": "2026-12-09",
-    "today_max_jobs": 9,
+    "today_max_jobs": 10,
     "today_last_error": null,
     "historical_max_jobs": 21,
     "consecutive_bad_days": 0,
@@ -201,11 +201,11 @@
   },
   "NVIDIA": {
     "date": "2026-12-09",
-    "today_max_jobs": 0,
-    "today_last_error": "NVIDIA: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+    "today_max_jobs": 20,
+    "today_last_error": null,
     "historical_max_jobs": 440,
-    "consecutive_bad_days": 3,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Intel": {
     "date": "2026-12-09",
@@ -337,7 +337,7 @@
   },
   "Scale AI": {
     "date": "2026-12-09",
-    "today_max_jobs": 160,
+    "today_max_jobs": 161,
     "today_last_error": null,
     "historical_max_jobs": 228,
     "consecutive_bad_days": 0,
@@ -353,7 +353,7 @@
   },
   "Anthropic": {
     "date": "2026-12-09",
-    "today_max_jobs": 681,
+    "today_max_jobs": 683,
     "today_last_error": null,
     "historical_max_jobs": 683,
     "consecutive_bad_days": 0,
@@ -385,7 +385,7 @@
   },
   "Figma": {
     "date": "2026-12-09",
-    "today_max_jobs": 144,
+    "today_max_jobs": 147,
     "today_last_error": null,
     "historical_max_jobs": 177,
     "consecutive_bad_days": 0,
@@ -401,15 +401,15 @@
   },
   "Ramp": {
     "date": "2026-12-09",
-    "today_max_jobs": 187,
+    "today_max_jobs": 188,
     "today_last_error": null,
-    "historical_max_jobs": 187,
+    "historical_max_jobs": 188,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Rippling": {
     "date": "2026-12-09",
-    "today_max_jobs": 49,
+    "today_max_jobs": 50,
     "today_last_error": null,
     "historical_max_jobs": 88,
     "consecutive_bad_days": 0,
@@ -425,9 +425,9 @@
   },
   "Robinhood": {
     "date": "2026-12-09",
-    "today_max_jobs": 180,
+    "today_max_jobs": 184,
     "today_last_error": null,
-    "historical_max_jobs": 182,
+    "historical_max_jobs": 184,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -465,7 +465,7 @@
   },
   "Waymo": {
     "date": "2026-12-09",
-    "today_max_jobs": 332,
+    "today_max_jobs": 334,
     "today_last_error": null,
     "historical_max_jobs": 400,
     "consecutive_bad_days": 0,
@@ -473,9 +473,9 @@
   },
   "Zoox": {
     "date": "2026-12-09",
-    "today_max_jobs": 248,
+    "today_max_jobs": 250,
     "today_last_error": null,
-    "historical_max_jobs": 249,
+    "historical_max_jobs": 250,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -505,7 +505,7 @@
   },
   "Zipline": {
     "date": "2026-12-09",
-    "today_max_jobs": 296,
+    "today_max_jobs": 299,
     "today_last_error": null,
     "historical_max_jobs": 362,
     "consecutive_bad_days": 0,
@@ -529,9 +529,9 @@
   },
   "Boston Dynamics": {
     "date": "2026-12-09",
-    "today_max_jobs": 91,
+    "today_max_jobs": 94,
     "today_last_error": null,
-    "historical_max_jobs": 92,
+    "historical_max_jobs": 94,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -673,7 +673,7 @@
   },
   "Cohere": {
     "date": "2026-12-09",
-    "today_max_jobs": 109,
+    "today_max_jobs": 110,
     "today_last_error": null,
     "historical_max_jobs": 152,
     "consecutive_bad_days": 0,
@@ -689,7 +689,7 @@
   },
   "Cerebras": {
     "date": "2026-12-09",
-    "today_max_jobs": 109,
+    "today_max_jobs": 113,
     "today_last_error": null,
     "historical_max_jobs": 136,
     "consecutive_bad_days": 0,
@@ -737,7 +737,7 @@
   },
   "Salesforce": {
     "date": "2026-12-09",
-    "today_max_jobs": 660,
+    "today_max_jobs": 700,
     "today_last_error": null,
     "historical_max_jobs": 720,
     "consecutive_bad_days": 0,
@@ -769,15 +769,15 @@
   },
   "SpaceX": {
     "date": "2026-12-09",
-    "today_max_jobs": 3402,
+    "today_max_jobs": 3438,
     "today_last_error": null,
-    "historical_max_jobs": 3402,
+    "historical_max_jobs": 3438,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Rocket Lab": {
     "date": "2026-12-09",
-    "today_max_jobs": 552,
+    "today_max_jobs": 554,
     "today_last_error": null,
     "historical_max_jobs": 586,
     "consecutive_bad_days": 0,
@@ -785,7 +785,7 @@
   },
   "Etched": {
     "date": "2026-12-09",
-    "today_max_jobs": 116,
+    "today_max_jobs": 119,
     "today_last_error": null,
     "historical_max_jobs": 124,
     "consecutive_bad_days": 0,
@@ -801,7 +801,7 @@
   },
   "Pony.ai": {
     "date": "2026-12-09",
-    "today_max_jobs": 8,
+    "today_max_jobs": 9,
     "today_last_error": null,
     "historical_max_jobs": 11,
     "consecutive_bad_days": 0,
@@ -921,7 +921,7 @@
   },
   "Standard Bots": {
     "date": "2026-12-09",
-    "today_max_jobs": 24,
+    "today_max_jobs": 25,
     "today_last_error": null,
     "historical_max_jobs": 39,
     "consecutive_bad_days": 0,
@@ -953,9 +953,9 @@
   },
   "Mistral AI": {
     "date": "2026-12-09",
-    "today_max_jobs": 287,
+    "today_max_jobs": 290,
     "today_last_error": null,
-    "historical_max_jobs": 288,
+    "historical_max_jobs": 290,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -969,7 +969,7 @@
   },
   "Man Group": {
     "date": "2026-12-09",
-    "today_max_jobs": 57,
+    "today_max_jobs": 58,
     "today_last_error": null,
     "historical_max_jobs": 72,
     "consecutive_bad_days": 0,
@@ -985,9 +985,9 @@
   },
   "Cognition": {
     "date": "2026-12-09",
-    "today_max_jobs": 129,
+    "today_max_jobs": 132,
     "today_last_error": null,
-    "historical_max_jobs": 129,
+    "historical_max_jobs": 132,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -1017,7 +1017,7 @@
   },
   "ElevenLabs": {
     "date": "2026-12-09",
-    "today_max_jobs": 86,
+    "today_max_jobs": 87,
     "today_last_error": null,
     "historical_max_jobs": 256,
     "consecutive_bad_days": 0,
@@ -1113,7 +1113,7 @@
   },
   "Osaro": {
     "date": "2026-12-09",
-    "today_max_jobs": 10,
+    "today_max_jobs": 11,
     "today_last_error": null,
     "historical_max_jobs": 11,
     "consecutive_bad_days": 0,
@@ -1177,7 +1177,7 @@
   },
   "Dyna Robotics": {
     "date": "2026-12-09",
-    "today_max_jobs": 27,
+    "today_max_jobs": 28,
     "today_last_error": null,
     "historical_max_jobs": 31,
     "consecutive_bad_days": 0,
@@ -1233,7 +1233,7 @@
   },
   "Rivian": {
     "date": "2026-12-09",
-    "today_max_jobs": 1007,
+    "today_max_jobs": 1010,
     "today_last_error": null,
     "historical_max_jobs": 1022,
     "consecutive_bad_days": 0,
@@ -1241,23 +1241,23 @@
   },
   "Astranis": {
     "date": "2026-12-09",
-    "today_max_jobs": 165,
+    "today_max_jobs": 166,
     "today_last_error": null,
-    "historical_max_jobs": 165,
+    "historical_max_jobs": 166,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "CesiumAstro": {
     "date": "2026-12-09",
-    "today_max_jobs": 414,
+    "today_max_jobs": 419,
     "today_last_error": null,
-    "historical_max_jobs": 414,
+    "historical_max_jobs": 419,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Lightmatter": {
     "date": "2026-12-09",
-    "today_max_jobs": 84,
+    "today_max_jobs": 86,
     "today_last_error": null,
     "historical_max_jobs": 86,
     "consecutive_bad_days": 0,
@@ -1273,9 +1273,9 @@
   },
   "Keysight": {
     "date": "2026-12-09",
-    "today_max_jobs": 782,
+    "today_max_jobs": 789,
     "today_last_error": null,
-    "historical_max_jobs": 786,
+    "historical_max_jobs": 789,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -1305,11 +1305,11 @@
   },
   "Microchip Technology": {
     "date": "2026-12-09",
-    "today_max_jobs": 0,
-    "today_last_error": "Microchip Technology: 429 Client Error: Too Many Requests for url: https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs",
+    "today_max_jobs": 20,
+    "today_last_error": null,
     "historical_max_jobs": 80,
-    "consecutive_bad_days": 3,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Synopsys": {
     "date": "2026-12-09",
@@ -1320,14 +1320,15 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "broadcom.wd1.myworkdayjobs.com": 1796838234.6384575,
-    "intel.wd1.myworkdayjobs.com": 1796838234.646342,
-    "nvidia.wd5.myworkdayjobs.com": 1796838234.6490374,
-    "marvell.wd1.myworkdayjobs.com": 1796838234.6843863,
-    "cadence.wd1.myworkdayjobs.com": 1796838236.6512263,
-    "altera.wd1.myworkdayjobs.com": 1796838237.625011,
-    "latticesemi.wd5.myworkdayjobs.com": 1796838237.8543978,
-    "microchiphr.wd5.myworkdayjobs.com": 1796838237.8981133,
-    "www.linkedin.com": 1796817537.9200976
+    "broadcom.wd1.myworkdayjobs.com": 1796894564.7400267,
+    "intel.wd1.myworkdayjobs.com": 1796894564.7422192,
+    "marvell.wd1.myworkdayjobs.com": 1796894564.8019648,
+    "www.linkedin.com": 1796873866.8404174,
+    "cadence.wd1.myworkdayjobs.com": 1796894566.9199638,
+    "nvidia.wd5.myworkdayjobs.com": 1796894566.9969785,
+    "altera.wd1.myworkdayjobs.com": 1796894568.160258,
+    "latticesemi.wd5.myworkdayjobs.com": 1796894568.2420275,
+    "microchiphr.wd5.myworkdayjobs.com": 1796894569.882472,
+    "bostondynamics.wd1.myworkdayjobs.com": 1796894632.6015081
   }
 }

@@ -6802,5 +6802,47 @@
     "title": "Summer 2027: AI Engineering Intern",
     "url": "https://careers.synopsys.com/job/sunnyvale/summer-2027-ai-engineering-intern/44408/104373452768",
     "updated_at": "2026-11-30"
+  },
+  "custom/amazon:Amazon:602cc359-9704-4f59-a0fb-2d56a17e3a5f": {
+    "company": "Amazon",
+    "title": "Robotics - Software Development Engineer Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
+    "updated_at": "November  2, 2026"
+  },
+  "greenhouse:Waymo:8465430": {
+    "company": "Waymo",
+    "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+    "updated_at": "2026-12-09T14:38:30-05:00"
+  },
+  "workday:Boston Dynamics:/job/Waltham-Office-POST/Platform-Mechanical-Engineer-Intern_R3497": {
+    "company": "Boston Dynamics",
+    "title": "Platform Mechanical Engineer Intern",
+    "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Mechanical-Engineer-Intern_R3497",
+    "updated_at": ""
+  },
+  "custom/jibe:Rivian:40045": {
+    "company": "Rivian",
+    "title": "UIUC Research Park Intern - Computation Methods, Thermal Analysis",
+    "url": "https://us-careers-rivian.icims.com/jobs/40045/login",
+    "updated_at": "2026-12-09T15:49:00+0000"
+  },
+  "custom/jibe:Rivian:39947": {
+    "company": "Rivian",
+    "title": "UIUC Research Park Intern - ADAS HW Systems Validation",
+    "url": "https://us-careers-rivian.icims.com/jobs/39947/login",
+    "updated_at": "2026-12-09T15:48:00+0000"
+  },
+  "custom/jibe:Rivian:40046": {
+    "company": "Rivian",
+    "title": "UIUC Research Park Intern - ML AI Motor Controls Algorithm",
+    "url": "https://us-careers-rivian.icims.com/jobs/40046/login",
+    "updated_at": "2026-12-09T15:49:00+0000"
+  },
+  "custom/jibe:Keysight:60402": {
+    "company": "Keysight",
+    "title": "Machine Learning Engineer - Internship",
+    "url": "https://careers-keysight.icims.com/jobs/60402/login",
+    "updated_at": "2026-12-09T19:55:00+0000"
   }
 }
