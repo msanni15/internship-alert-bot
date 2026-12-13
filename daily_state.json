@@ -686,5 +686,9 @@
   "2026-12-12": {
     "new_jobs_found": 1,
     "daily_summary_sent": false
+  },
+  "2026-12-13": {
+    "new_jobs_found": 0,
+    "daily_summary_sent": false
   }
 }
