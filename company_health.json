@@ -49,7 +49,7 @@
   },
   "IMC": {
     "date": "2026-12-13",
-    "today_max_jobs": 138,
+    "today_max_jobs": 140,
     "today_last_error": null,
     "historical_max_jobs": 177,
     "consecutive_bad_days": 0,
@@ -265,7 +265,7 @@
   },
   "Amazon": {
     "date": "2026-12-13",
-    "today_max_jobs": 2049,
+    "today_max_jobs": 2052,
     "today_last_error": null,
     "historical_max_jobs": 2133,
     "consecutive_bad_days": 0,
@@ -353,15 +353,15 @@
   },
   "Anthropic": {
     "date": "2026-12-13",
-    "today_max_jobs": 718,
+    "today_max_jobs": 721,
     "today_last_error": null,
-    "historical_max_jobs": 718,
+    "historical_max_jobs": 721,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Perplexity": {
     "date": "2026-12-13",
-    "today_max_jobs": 146,
+    "today_max_jobs": 147,
     "today_last_error": null,
     "historical_max_jobs": 151,
     "consecutive_bad_days": 0,
@@ -673,7 +673,7 @@
   },
   "Cohere": {
     "date": "2026-12-13",
-    "today_max_jobs": 117,
+    "today_max_jobs": 118,
     "today_last_error": null,
     "historical_max_jobs": 152,
     "consecutive_bad_days": 0,
@@ -753,7 +753,7 @@
   },
   "Cloudflare": {
     "date": "2026-12-13",
-    "today_max_jobs": 551,
+    "today_max_jobs": 552,
     "today_last_error": null,
     "historical_max_jobs": 553,
     "consecutive_bad_days": 0,
@@ -769,9 +769,9 @@
   },
   "SpaceX": {
     "date": "2026-12-13",
-    "today_max_jobs": 3481,
+    "today_max_jobs": 3484,
     "today_last_error": null,
-    "historical_max_jobs": 3481,
+    "historical_max_jobs": 3484,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -1320,14 +1320,14 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "nvidia.wd5.myworkdayjobs.com": 1797190709.8345723,
-    "intel.wd1.myworkdayjobs.com": 1797190709.8520308,
-    "broadcom.wd1.myworkdayjobs.com": 1797190709.9172454,
-    "marvell.wd1.myworkdayjobs.com": 1797190709.9196818,
-    "www.linkedin.com": 1797170010.6348057,
-    "cadence.wd1.myworkdayjobs.com": 1797190712.0374124,
-    "altera.wd1.myworkdayjobs.com": 1797190712.988119,
-    "latticesemi.wd5.myworkdayjobs.com": 1797190713.2648573,
-    "microchiphr.wd5.myworkdayjobs.com": 1797190713.2708833
+    "nvidia.wd5.myworkdayjobs.com": 1797248733.918546,
+    "broadcom.wd1.myworkdayjobs.com": 1797248733.995217,
+    "marvell.wd1.myworkdayjobs.com": 1797248734.0248384,
+    "intel.wd1.myworkdayjobs.com": 1797248734.0562325,
+    "www.linkedin.com": 1797228035.0266054,
+    "cadence.wd1.myworkdayjobs.com": 1797248736.6337712,
+    "altera.wd1.myworkdayjobs.com": 1797248737.790766,
+    "microchiphr.wd5.myworkdayjobs.com": 1797248737.8534005,
+    "latticesemi.wd5.myworkdayjobs.com": 1797248737.859901
   }
 }
