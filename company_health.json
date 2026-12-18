@@ -1,14 +1,14 @@
 {
   "Jane Street": {
-    "date": "2026-12-17",
-    "today_max_jobs": 217,
+    "date": "2026-12-18",
+    "today_max_jobs": 214,
     "today_last_error": null,
     "historical_max_jobs": 235,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Citadel": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 0,
@@ -16,7 +16,7 @@
     "alerted": false
   },
   "Citadel Securities": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 0,
@@ -24,7 +24,7 @@
     "alerted": false
   },
   "Hudson River Trading": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 81,
     "today_last_error": null,
     "historical_max_jobs": 90,
@@ -32,7 +32,7 @@
     "alerted": false
   },
   "Jump Trading": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 58,
     "today_last_error": null,
     "historical_max_jobs": 114,
@@ -40,31 +40,31 @@
     "alerted": false
   },
   "Optiver": {
-    "date": "2026-12-17",
-    "today_max_jobs": 133,
+    "date": "2026-12-18",
+    "today_max_jobs": 135,
     "today_last_error": null,
     "historical_max_jobs": 178,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "IMC": {
-    "date": "2026-12-17",
-    "today_max_jobs": 137,
+    "date": "2026-12-18",
+    "today_max_jobs": 135,
     "today_last_error": null,
     "historical_max_jobs": 177,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "DRW": {
-    "date": "2026-12-17",
-    "today_max_jobs": 143,
+    "date": "2026-12-18",
+    "today_max_jobs": 142,
     "today_last_error": null,
     "historical_max_jobs": 180,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Five Rings": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 22,
     "today_last_error": null,
     "historical_max_jobs": 22,
@@ -72,7 +72,7 @@
     "alerted": false
   },
   "Radix Trading": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 3,
     "today_last_error": null,
     "historical_max_jobs": 8,
@@ -80,15 +80,15 @@
     "alerted": false
   },
   "Tower Research": {
-    "date": "2026-12-17",
-    "today_max_jobs": 90,
+    "date": "2026-12-18",
+    "today_max_jobs": 89,
     "today_last_error": null,
     "historical_max_jobs": 101,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Akuna Capital": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 31,
     "today_last_error": null,
     "historical_max_jobs": 42,
@@ -96,7 +96,7 @@
     "alerted": false
   },
   "Wolverine Trading": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 10,
     "today_last_error": null,
     "historical_max_jobs": 16,
@@ -104,7 +104,7 @@
     "alerted": false
   },
   "Point72": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 199,
     "today_last_error": null,
     "historical_max_jobs": 239,
@@ -112,7 +112,7 @@
     "alerted": false
   },
   "AQR": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 48,
     "today_last_error": null,
     "historical_max_jobs": 57,
@@ -120,15 +120,15 @@
     "alerted": false
   },
   "Millennium": {
-    "date": "2026-12-17",
-    "today_max_jobs": 112,
+    "date": "2026-12-18",
+    "today_max_jobs": 110,
     "today_last_error": null,
     "historical_max_jobs": 132,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Schonfeld": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 65,
     "today_last_error": null,
     "historical_max_jobs": 83,
@@ -136,7 +136,7 @@
     "alerted": false
   },
   "Voleon": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 60,
     "today_last_error": null,
     "historical_max_jobs": 65,
@@ -144,31 +144,31 @@
     "alerted": false
   },
   "G-Research": {
-    "date": "2026-12-17",
-    "today_max_jobs": 64,
+    "date": "2026-12-18",
+    "today_max_jobs": 63,
     "today_last_error": null,
     "historical_max_jobs": 74,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Virtu Financial": {
-    "date": "2026-12-17",
-    "today_max_jobs": 39,
+    "date": "2026-12-18",
+    "today_max_jobs": 40,
     "today_last_error": null,
     "historical_max_jobs": 51,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Flow Traders": {
-    "date": "2026-12-17",
-    "today_max_jobs": 41,
+    "date": "2026-12-18",
+    "today_max_jobs": 43,
     "today_last_error": null,
     "historical_max_jobs": 49,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Aquatic Capital": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 7,
     "today_last_error": null,
     "historical_max_jobs": 13,
@@ -176,7 +176,7 @@
     "alerted": false
   },
   "Old Mission": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 37,
     "today_last_error": null,
     "historical_max_jobs": 43,
@@ -184,7 +184,7 @@
     "alerted": false
   },
   "Belvedere Trading": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 9,
     "today_last_error": null,
     "historical_max_jobs": 21,
@@ -192,7 +192,7 @@
     "alerted": false
   },
   "TransMarket Group": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 17,
     "today_last_error": null,
     "historical_max_jobs": 19,
@@ -200,39 +200,39 @@
     "alerted": false
   },
   "NVIDIA": {
-    "date": "2026-12-17",
-    "today_max_jobs": 60,
+    "date": "2026-12-18",
+    "today_max_jobs": 0,
     "today_last_error": "NVIDIA: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
     "historical_max_jobs": 440,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Intel": {
-    "date": "2026-12-17",
-    "today_max_jobs": 20,
+    "date": "2026-12-18",
+    "today_max_jobs": 0,
     "today_last_error": "Intel: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
     "historical_max_jobs": 534,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Broadcom": {
-    "date": "2026-12-17",
-    "today_max_jobs": 20,
+    "date": "2026-12-18",
+    "today_max_jobs": 0,
     "today_last_error": "Broadcom: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
     "historical_max_jobs": 412,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Marvell": {
-    "date": "2026-12-17",
-    "today_max_jobs": 20,
+    "date": "2026-12-18",
+    "today_max_jobs": 0,
     "today_last_error": "Marvell: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
     "historical_max_jobs": 471,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Google Silicon": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 0,
@@ -240,15 +240,15 @@
     "alerted": false
   },
   "Samsung Semiconductor": {
-    "date": "2026-12-17",
-    "today_max_jobs": 70,
+    "date": "2026-12-18",
+    "today_max_jobs": 69,
     "today_last_error": null,
     "historical_max_jobs": 80,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Tesla": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 0,
@@ -256,55 +256,55 @@
     "alerted": false
   },
   "Google": {
-    "date": "2026-12-17",
-    "today_max_jobs": 43,
+    "date": "2026-12-18",
+    "today_max_jobs": 44,
     "today_last_error": null,
-    "historical_max_jobs": 43,
+    "historical_max_jobs": 44,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Amazon": {
-    "date": "2026-12-17",
-    "today_max_jobs": 2079,
+    "date": "2026-12-18",
+    "today_max_jobs": 2071,
     "today_last_error": null,
     "historical_max_jobs": 2133,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Roblox": {
-    "date": "2026-12-17",
-    "today_max_jobs": 255,
+    "date": "2026-12-18",
+    "today_max_jobs": 253,
     "today_last_error": null,
     "historical_max_jobs": 277,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Databricks": {
-    "date": "2026-12-17",
-    "today_max_jobs": 772,
+    "date": "2026-12-18",
+    "today_max_jobs": 752,
     "today_last_error": null,
     "historical_max_jobs": 928,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Stripe": {
-    "date": "2026-12-17",
-    "today_max_jobs": 743,
+    "date": "2026-12-18",
+    "today_max_jobs": 741,
     "today_last_error": null,
     "historical_max_jobs": 793,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Airbnb": {
-    "date": "2026-12-17",
-    "today_max_jobs": 181,
+    "date": "2026-12-18",
+    "today_max_jobs": 180,
     "today_last_error": null,
     "historical_max_jobs": 217,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Uber": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 32,
     "today_last_error": null,
     "historical_max_jobs": 44,
@@ -312,87 +312,87 @@
     "alerted": false
   },
   "DoorDash": {
-    "date": "2026-12-17",
-    "today_max_jobs": 408,
+    "date": "2026-12-18",
+    "today_max_jobs": 405,
     "today_last_error": null,
     "historical_max_jobs": 475,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Pinterest": {
-    "date": "2026-12-17",
-    "today_max_jobs": 132,
+    "date": "2026-12-18",
+    "today_max_jobs": 131,
     "today_last_error": null,
     "historical_max_jobs": 226,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Snap": {
-    "date": "2026-12-17",
-    "today_max_jobs": 197,
+    "date": "2026-12-18",
+    "today_max_jobs": 188,
     "today_last_error": null,
     "historical_max_jobs": 221,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Scale AI": {
-    "date": "2026-12-17",
-    "today_max_jobs": 162,
+    "date": "2026-12-18",
+    "today_max_jobs": 153,
     "today_last_error": null,
     "historical_max_jobs": 228,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "OpenAI": {
-    "date": "2026-12-17",
-    "today_max_jobs": 898,
+    "date": "2026-12-18",
+    "today_max_jobs": 892,
     "today_last_error": null,
     "historical_max_jobs": 905,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Anthropic": {
-    "date": "2026-12-17",
-    "today_max_jobs": 721,
+    "date": "2026-12-18",
+    "today_max_jobs": 719,
     "today_last_error": null,
     "historical_max_jobs": 722,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Perplexity": {
-    "date": "2026-12-17",
-    "today_max_jobs": 151,
+    "date": "2026-12-18",
+    "today_max_jobs": 152,
     "today_last_error": null,
-    "historical_max_jobs": 151,
+    "historical_max_jobs": 152,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Cursor / Anysphere": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 137,
-    "consecutive_bad_days": 16,
+    "consecutive_bad_days": 17,
     "alerted": true
   },
   "Applied Intuition": {
-    "date": "2026-12-17",
-    "today_max_jobs": 244,
+    "date": "2026-12-18",
+    "today_max_jobs": 243,
     "today_last_error": null,
     "historical_max_jobs": 336,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Figma": {
-    "date": "2026-12-17",
-    "today_max_jobs": 157,
+    "date": "2026-12-18",
+    "today_max_jobs": 155,
     "today_last_error": null,
     "historical_max_jobs": 177,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Notion": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 172,
     "today_last_error": null,
     "historical_max_jobs": 179,
@@ -400,23 +400,23 @@
     "alerted": false
   },
   "Ramp": {
-    "date": "2026-12-17",
-    "today_max_jobs": 185,
+    "date": "2026-12-18",
+    "today_max_jobs": 183,
     "today_last_error": null,
     "historical_max_jobs": 189,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Rippling": {
-    "date": "2026-12-17",
-    "today_max_jobs": 53,
+    "date": "2026-12-18",
+    "today_max_jobs": 52,
     "today_last_error": null,
     "historical_max_jobs": 88,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Plaid": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 133,
     "today_last_error": null,
     "historical_max_jobs": 149,
@@ -424,7 +424,7 @@
     "alerted": false
   },
   "Robinhood": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 214,
     "today_last_error": null,
     "historical_max_jobs": 214,
@@ -432,15 +432,15 @@
     "alerted": false
   },
   "Coinbase": {
-    "date": "2026-12-17",
-    "today_max_jobs": 225,
+    "date": "2026-12-18",
+    "today_max_jobs": 223,
     "today_last_error": null,
     "historical_max_jobs": 286,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Vercel": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 83,
     "today_last_error": null,
     "historical_max_jobs": 96,
@@ -448,15 +448,15 @@
     "alerted": false
   },
   "LinkedIn": {
-    "date": "2026-12-17",
-    "today_max_jobs": 4,
+    "date": "2026-12-18",
+    "today_max_jobs": 0,
     "today_last_error": "LinkedIn: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?f_C=1337&keywords=intern&location=United+States&start=0",
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "1X": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 139,
     "today_last_error": null,
     "historical_max_jobs": 139,
@@ -464,39 +464,39 @@
     "alerted": false
   },
   "Waymo": {
-    "date": "2026-12-17",
-    "today_max_jobs": 324,
+    "date": "2026-12-18",
+    "today_max_jobs": 321,
     "today_last_error": null,
     "historical_max_jobs": 400,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Zoox": {
-    "date": "2026-12-17",
-    "today_max_jobs": 275,
+    "date": "2026-12-18",
+    "today_max_jobs": 274,
     "today_last_error": null,
     "historical_max_jobs": 275,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Nuro": {
-    "date": "2026-12-17",
-    "today_max_jobs": 90,
+    "date": "2026-12-18",
+    "today_max_jobs": 89,
     "today_last_error": null,
     "historical_max_jobs": 111,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Aurora": {
-    "date": "2026-12-17",
-    "today_max_jobs": 80,
+    "date": "2026-12-18",
+    "today_max_jobs": 77,
     "today_last_error": null,
     "historical_max_jobs": 106,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Skydio": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 194,
     "today_last_error": null,
     "historical_max_jobs": 196,
@@ -504,31 +504,31 @@
     "alerted": false
   },
   "Zipline": {
-    "date": "2026-12-17",
-    "today_max_jobs": 276,
+    "date": "2026-12-18",
+    "today_max_jobs": 277,
     "today_last_error": null,
     "historical_max_jobs": 362,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Shield AI": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 678,
-    "consecutive_bad_days": 33,
+    "consecutive_bad_days": 34,
     "alerted": true
   },
   "Figure AI": {
-    "date": "2026-12-17",
-    "today_max_jobs": 117,
+    "date": "2026-12-18",
+    "today_max_jobs": 116,
     "today_last_error": null,
     "historical_max_jobs": 129,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Boston Dynamics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 93,
     "today_last_error": null,
     "historical_max_jobs": 94,
@@ -536,15 +536,15 @@
     "alerted": false
   },
   "Agility Robotics": {
-    "date": "2026-12-17",
-    "today_max_jobs": 60,
+    "date": "2026-12-18",
+    "today_max_jobs": 58,
     "today_last_error": null,
     "historical_max_jobs": 81,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Kodiak Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 43,
     "today_last_error": null,
     "historical_max_jobs": 72,
@@ -552,7 +552,7 @@
     "alerted": false
   },
   "Waabi": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 68,
     "today_last_error": null,
     "historical_max_jobs": 97,
@@ -560,7 +560,7 @@
     "alerted": false
   },
   "Motional": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 66,
     "today_last_error": null,
     "historical_max_jobs": 84,
@@ -568,7 +568,7 @@
     "alerted": false
   },
   "WeRide": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 4,
     "today_last_error": null,
     "historical_max_jobs": 31,
@@ -576,7 +576,7 @@
     "alerted": false
   },
   "FieldAI": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 69,
     "today_last_error": null,
     "historical_max_jobs": 136,
@@ -584,7 +584,7 @@
     "alerted": false
   },
   "Hermeus": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 80,
     "today_last_error": null,
     "historical_max_jobs": 91,
@@ -592,7 +592,7 @@
     "alerted": false
   },
   "Toyota Research Institute": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 55,
     "today_last_error": null,
     "historical_max_jobs": 55,
@@ -600,7 +600,7 @@
     "alerted": false
   },
   "Pyka": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 18,
     "today_last_error": null,
     "historical_max_jobs": 22,
@@ -608,7 +608,7 @@
     "alerted": false
   },
   "Saronic": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 322,
     "today_last_error": null,
     "historical_max_jobs": 325,
@@ -616,7 +616,7 @@
     "alerted": false
   },
   "Ambi Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 4,
     "today_last_error": null,
     "historical_max_jobs": 7,
@@ -624,15 +624,15 @@
     "alerted": false
   },
   "RIVR": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 37,
-    "consecutive_bad_days": 27,
+    "consecutive_bad_days": 28,
     "alerted": true
   },
   "SK Hynix": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 65,
     "today_last_error": null,
     "historical_max_jobs": 65,
@@ -640,7 +640,7 @@
     "alerted": false
   },
   "Seven Research": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 16,
     "today_last_error": null,
     "historical_max_jobs": 16,
@@ -648,7 +648,7 @@
     "alerted": false
   },
   "Physical Intelligence": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 40,
     "today_last_error": null,
     "historical_max_jobs": 48,
@@ -656,7 +656,7 @@
     "alerted": false
   },
   "Apptronik": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 82,
     "today_last_error": null,
     "historical_max_jobs": 91,
@@ -672,7 +672,7 @@
     "alerted": true
   },
   "Cohere": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 130,
     "today_last_error": null,
     "historical_max_jobs": 152,
@@ -680,15 +680,15 @@
     "alerted": false
   },
   "Hugging Face": {
-    "date": "2026-12-17",
-    "today_max_jobs": 7,
+    "date": "2026-12-18",
+    "today_max_jobs": 5,
     "today_last_error": null,
     "historical_max_jobs": 10,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Cerebras": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 113,
     "today_last_error": null,
     "historical_max_jobs": 136,
@@ -696,31 +696,31 @@
     "alerted": false
   },
   "Groq": {
-    "date": "2026-12-17",
-    "today_max_jobs": 35,
+    "date": "2026-12-18",
+    "today_max_jobs": 34,
     "today_last_error": null,
     "historical_max_jobs": 42,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Squarepoint Capital": {
-    "date": "2026-12-17",
-    "today_max_jobs": 85,
+    "date": "2026-12-18",
+    "today_max_jobs": 84,
     "today_last_error": null,
     "historical_max_jobs": 95,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "QRT": {
-    "date": "2026-12-17",
-    "today_max_jobs": 210,
+    "date": "2026-12-18",
+    "today_max_jobs": 209,
     "today_last_error": null,
     "historical_max_jobs": 214,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "CTC": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 20,
     "today_last_error": null,
     "historical_max_jobs": 26,
@@ -728,7 +728,7 @@
     "alerted": false
   },
   "ExodusPoint": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 3,
     "today_last_error": null,
     "historical_max_jobs": 5,
@@ -736,39 +736,39 @@
     "alerted": false
   },
   "Salesforce": {
-    "date": "2026-12-17",
-    "today_max_jobs": 659,
+    "date": "2026-12-18",
+    "today_max_jobs": 620,
     "today_last_error": null,
     "historical_max_jobs": 720,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Snowflake": {
-    "date": "2026-12-17",
-    "today_max_jobs": 408,
+    "date": "2026-12-18",
+    "today_max_jobs": 402,
     "today_last_error": null,
     "historical_max_jobs": 419,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Cloudflare": {
-    "date": "2026-12-17",
-    "today_max_jobs": 556,
+    "date": "2026-12-18",
+    "today_max_jobs": 557,
     "today_last_error": null,
     "historical_max_jobs": 558,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Neuralink": {
-    "date": "2026-12-17",
-    "today_max_jobs": 80,
+    "date": "2026-12-18",
+    "today_max_jobs": 79,
     "today_last_error": null,
     "historical_max_jobs": 83,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "SpaceX": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 3578,
     "today_last_error": null,
     "historical_max_jobs": 3578,
@@ -776,15 +776,15 @@
     "alerted": false
   },
   "Rocket Lab": {
-    "date": "2026-12-17",
-    "today_max_jobs": 567,
+    "date": "2026-12-18",
+    "today_max_jobs": 561,
     "today_last_error": null,
     "historical_max_jobs": 586,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Etched": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 130,
     "today_last_error": null,
     "historical_max_jobs": 130,
@@ -792,15 +792,15 @@
     "alerted": false
   },
   "Cadence": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": "Cadence: 429 Client Error: Too Many Requests for url: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/external_careers/jobs",
     "historical_max_jobs": 541,
-    "consecutive_bad_days": 0,
+    "consecutive_bad_days": 1,
     "alerted": false
   },
   "Pony.ai": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 9,
     "today_last_error": null,
     "historical_max_jobs": 11,
@@ -808,7 +808,7 @@
     "alerted": false
   },
   "D. E. Shaw": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 0,
@@ -816,7 +816,7 @@
     "alerted": false
   },
   "Susquehanna International Group (SIG)": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 0,
@@ -824,7 +824,7 @@
     "alerted": false
   },
   "Apple": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 0,
@@ -832,7 +832,7 @@
     "alerted": false
   },
   "Voloridge Investment Management": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 0,
@@ -840,7 +840,7 @@
     "alerted": false
   },
   "Skyworks": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 0,
@@ -848,7 +848,7 @@
     "alerted": false
   },
   "Sanctuary AI": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 0,
@@ -856,7 +856,7 @@
     "alerted": false
   },
   "Wing": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 41,
     "today_last_error": null,
     "historical_max_jobs": 57,
@@ -864,15 +864,15 @@
     "alerted": false
   },
   "Apex.AI": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 8,
-    "consecutive_bad_days": 16,
+    "consecutive_bad_days": 17,
     "alerted": true
   },
   "Dexterity": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 6,
     "today_last_error": null,
     "historical_max_jobs": 33,
@@ -880,7 +880,7 @@
     "alerted": false
   },
   "Nimble Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 33,
     "today_last_error": null,
     "historical_max_jobs": 41,
@@ -888,7 +888,7 @@
     "alerted": false
   },
   "Gecko Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 22,
     "today_last_error": null,
     "historical_max_jobs": 25,
@@ -896,7 +896,7 @@
     "alerted": false
   },
   "Serve Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 17,
     "today_last_error": null,
     "historical_max_jobs": 53,
@@ -904,7 +904,7 @@
     "alerted": false
   },
   "Path Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 76,
     "today_last_error": null,
     "historical_max_jobs": 76,
@@ -912,7 +912,7 @@
     "alerted": false
   },
   "Diligent Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 2,
     "today_last_error": null,
     "historical_max_jobs": 17,
@@ -920,7 +920,7 @@
     "alerted": false
   },
   "Standard Bots": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 21,
     "today_last_error": null,
     "historical_max_jobs": 39,
@@ -928,7 +928,7 @@
     "alerted": false
   },
   "Locus Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 9,
     "today_last_error": null,
     "historical_max_jobs": 9,
@@ -936,15 +936,15 @@
     "alerted": false
   },
   "Thinking Machines Lab": {
-    "date": "2026-12-17",
-    "today_max_jobs": 57,
+    "date": "2026-12-18",
+    "today_max_jobs": 55,
     "today_last_error": null,
     "historical_max_jobs": 60,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Safe Superintelligence": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": null,
     "historical_max_jobs": 0,
@@ -952,15 +952,15 @@
     "alerted": false
   },
   "Mistral AI": {
-    "date": "2026-12-17",
-    "today_max_jobs": 296,
+    "date": "2026-12-18",
+    "today_max_jobs": 292,
     "today_last_error": null,
     "historical_max_jobs": 296,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "PDT Partners": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 16,
     "today_last_error": null,
     "historical_max_jobs": 16,
@@ -968,7 +968,7 @@
     "alerted": false
   },
   "Man Group": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 52,
     "today_last_error": null,
     "historical_max_jobs": 72,
@@ -976,23 +976,23 @@
     "alerted": false
   },
   "AMD": {
-    "date": "2026-12-17",
-    "today_max_jobs": 1229,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f5f54cc3f90>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "date": "2026-12-18",
+    "today_max_jobs": 0,
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f009c24dd50>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Cognition": {
-    "date": "2026-12-17",
-    "today_max_jobs": 176,
+    "date": "2026-12-18",
+    "today_max_jobs": 182,
     "today_last_error": null,
-    "historical_max_jobs": 178,
+    "historical_max_jobs": 182,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Reflection AI": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 41,
     "today_last_error": null,
     "historical_max_jobs": 64,
@@ -1000,7 +1000,7 @@
     "alerted": false
   },
   "World Labs": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 8,
     "today_last_error": null,
     "historical_max_jobs": 9,
@@ -1008,23 +1008,23 @@
     "alerted": false
   },
   "Sierra AI": {
-    "date": "2026-12-17",
-    "today_max_jobs": 199,
+    "date": "2026-12-18",
+    "today_max_jobs": 195,
     "today_last_error": null,
     "historical_max_jobs": 220,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "ElevenLabs": {
-    "date": "2026-12-17",
-    "today_max_jobs": 91,
+    "date": "2026-12-18",
+    "today_max_jobs": 90,
     "today_last_error": null,
     "historical_max_jobs": 256,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Runway": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 3,
     "today_last_error": null,
     "historical_max_jobs": 4,
@@ -1032,7 +1032,7 @@
     "alerted": false
   },
   "Luma AI": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 10,
     "today_last_error": null,
     "historical_max_jobs": 52,
@@ -1040,7 +1040,7 @@
     "alerted": false
   },
   "Together AI": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 82,
     "today_last_error": null,
     "historical_max_jobs": 88,
@@ -1048,15 +1048,15 @@
     "alerted": false
   },
   "Suno": {
-    "date": "2026-12-17",
-    "today_max_jobs": 43,
+    "date": "2026-12-18",
+    "today_max_jobs": 42,
     "today_last_error": null,
     "historical_max_jobs": 74,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Poolside AI": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 4,
     "today_last_error": null,
     "historical_max_jobs": 16,
@@ -1064,7 +1064,7 @@
     "alerted": false
   },
   "Fireworks AI": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 104,
     "today_last_error": null,
     "historical_max_jobs": 105,
@@ -1072,7 +1072,7 @@
     "alerted": false
   },
   "Imbue": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 3,
     "today_last_error": null,
     "historical_max_jobs": 3,
@@ -1080,7 +1080,7 @@
     "alerted": false
   },
   "Outrider": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 16,
     "today_last_error": null,
     "historical_max_jobs": 16,
@@ -1088,15 +1088,15 @@
     "alerted": false
   },
   "Dexory": {
-    "date": "2026-12-17",
-    "today_max_jobs": 27,
+    "date": "2026-12-18",
+    "today_max_jobs": 26,
     "today_last_error": null,
     "historical_max_jobs": 38,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Formic": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 74,
     "today_last_error": null,
     "historical_max_jobs": 74,
@@ -1104,7 +1104,7 @@
     "alerted": false
   },
   "Pickle Robot": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 13,
     "today_last_error": null,
     "historical_max_jobs": 15,
@@ -1112,7 +1112,7 @@
     "alerted": false
   },
   "Osaro": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 9,
     "today_last_error": null,
     "historical_max_jobs": 11,
@@ -1120,7 +1120,7 @@
     "alerted": false
   },
   "Cobalt Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 10,
     "today_last_error": null,
     "historical_max_jobs": 10,
@@ -1128,7 +1128,7 @@
     "alerted": false
   },
   "Bright Machines": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 14,
     "today_last_error": null,
     "historical_max_jobs": 18,
@@ -1136,15 +1136,15 @@
     "alerted": false
   },
   "Bedrock Robotics": {
-    "date": "2026-12-17",
-    "today_max_jobs": 66,
+    "date": "2026-12-18",
+    "today_max_jobs": 64,
     "today_last_error": null,
     "historical_max_jobs": 66,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Foxglove": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 1,
     "today_last_error": null,
     "historical_max_jobs": 5,
@@ -1152,7 +1152,7 @@
     "alerted": false
   },
   "Mujin": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 89,
     "today_last_error": null,
     "historical_max_jobs": 95,
@@ -1160,7 +1160,7 @@
     "alerted": false
   },
   "Viam": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 9,
     "today_last_error": null,
     "historical_max_jobs": 10,
@@ -1168,7 +1168,7 @@
     "alerted": false
   },
   "Robust AI": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 6,
     "today_last_error": null,
     "historical_max_jobs": 6,
@@ -1176,7 +1176,7 @@
     "alerted": false
   },
   "Dyna Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 27,
     "today_last_error": null,
     "historical_max_jobs": 31,
@@ -1184,15 +1184,15 @@
     "alerted": false
   },
   "Sunday Robotics": {
-    "date": "2026-12-17",
-    "today_max_jobs": 39,
+    "date": "2026-12-18",
+    "today_max_jobs": 38,
     "today_last_error": null,
     "historical_max_jobs": 39,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Intrinsic": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 7,
     "today_last_error": null,
     "historical_max_jobs": 19,
@@ -1200,7 +1200,7 @@
     "alerted": false
   },
   "May Mobility": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 36,
     "today_last_error": null,
     "historical_max_jobs": 36,
@@ -1208,7 +1208,7 @@
     "alerted": false
   },
   "Reflex Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 8,
     "today_last_error": null,
     "historical_max_jobs": 8,
@@ -1216,15 +1216,15 @@
     "alerted": false
   },
   "Torc Robotics": {
-    "date": "2026-12-17",
-    "today_max_jobs": 34,
+    "date": "2026-12-18",
+    "today_max_jobs": 33,
     "today_last_error": null,
     "historical_max_jobs": 53,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Chef Robotics": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 6,
     "today_last_error": null,
     "historical_max_jobs": 6,
@@ -1232,23 +1232,23 @@
     "alerted": false
   },
   "Rivian": {
-    "date": "2026-12-17",
-    "today_max_jobs": 1008,
-    "today_last_error": "Rivian: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rivian.com', port=443) at 0x7f5f54cd1110>, 'Connection to careers.rivian.com timed out. (connect timeout=45)'))",
+    "date": "2026-12-18",
+    "today_max_jobs": 0,
+    "today_last_error": "Rivian: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rivian.com', port=443) at 0x7f0080e32ad0>, 'Connection to careers.rivian.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1022,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Astranis": {
-    "date": "2026-12-17",
-    "today_max_jobs": 160,
+    "date": "2026-12-18",
+    "today_max_jobs": 148,
     "today_last_error": null,
     "historical_max_jobs": 166,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "CesiumAstro": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 482,
     "today_last_error": null,
     "historical_max_jobs": 482,
@@ -1256,39 +1256,39 @@
     "alerted": false
   },
   "Lightmatter": {
-    "date": "2026-12-17",
-    "today_max_jobs": 85,
+    "date": "2026-12-18",
+    "today_max_jobs": 84,
     "today_last_error": null,
     "historical_max_jobs": 86,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Altera": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 0,
     "today_last_error": "Altera: 429 Client Error: Too Many Requests for url: https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/Altera/jobs",
     "historical_max_jobs": 20,
-    "consecutive_bad_days": 5,
+    "consecutive_bad_days": 6,
     "alerted": true
   },
   "Keysight": {
-    "date": "2026-12-17",
-    "today_max_jobs": 788,
-    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7f5f54cd3750>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
+    "date": "2026-12-18",
+    "today_max_jobs": 0,
+    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7f0080e93150>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 795,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Garmin": {
-    "date": "2026-12-17",
-    "today_max_jobs": 410,
+    "date": "2026-12-18",
+    "today_max_jobs": 0,
     "today_last_error": "Garmin: 404 Client Error: Not Found for url: https://careers.garmin.com/api/jobs?limit=100&page=1",
     "historical_max_jobs": 434,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Tenstorrent": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "today_max_jobs": 12,
     "today_last_error": null,
     "historical_max_jobs": 13,
@@ -1296,38 +1296,38 @@
     "alerted": false
   },
   "Lattice Semiconductor": {
-    "date": "2026-12-17",
-    "today_max_jobs": 60,
+    "date": "2026-12-18",
+    "today_max_jobs": 0,
     "today_last_error": "Lattice Semiconductor: 429 Client Error: Too Many Requests for url: https://latticesemi.wd5.myworkdayjobs.com/wday/cxs/latticesemi/latticesemiconductorscareers/jobs",
     "historical_max_jobs": 100,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Microchip Technology": {
-    "date": "2026-12-17",
-    "today_max_jobs": 60,
-    "today_last_error": null,
+    "date": "2026-12-18",
+    "today_max_jobs": 0,
+    "today_last_error": "Microchip Technology: 429 Client Error: Too Many Requests for url: https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs",
     "historical_max_jobs": 100,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Synopsys": {
-    "date": "2026-12-17",
-    "today_max_jobs": 35,
+    "date": "2026-12-18",
+    "today_max_jobs": 33,
     "today_last_error": null,
     "historical_max_jobs": 41,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "intel.wd1.myworkdayjobs.com": 1797593966.0620413,
-    "nvidia.wd5.myworkdayjobs.com": 1797593966.0654986,
-    "marvell.wd1.myworkdayjobs.com": 1797593966.1303763,
-    "broadcom.wd1.myworkdayjobs.com": 1797593966.1681633,
-    "www.linkedin.com": 1797573266.7634876,
-    "cadence.wd1.myworkdayjobs.com": 1797593968.622684,
-    "altera.wd1.myworkdayjobs.com": 1797593969.8369505,
-    "latticesemi.wd5.myworkdayjobs.com": 1797593969.926745,
-    "microchiphr.wd5.myworkdayjobs.com": 1797593971.6257133
+    "marvell.wd1.myworkdayjobs.com": 1797620659.658995,
+    "intel.wd1.myworkdayjobs.com": 1797620659.6634638,
+    "nvidia.wd5.myworkdayjobs.com": 1797620659.6871083,
+    "broadcom.wd1.myworkdayjobs.com": 1797620659.7468145,
+    "www.linkedin.com": 1797599960.8533754,
+    "cadence.wd1.myworkdayjobs.com": 1797620662.444529,
+    "altera.wd1.myworkdayjobs.com": 1797620663.7851422,
+    "microchiphr.wd5.myworkdayjobs.com": 1797620663.8834643,
+    "latticesemi.wd5.myworkdayjobs.com": 1797620663.8855543
   }
 }

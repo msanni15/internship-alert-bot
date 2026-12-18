@@ -706,5 +706,9 @@
   "2026-12-17": {
     "new_jobs_found": 5,
     "daily_summary_sent": false
+  },
+  "2026-12-18": {
+    "new_jobs_found": 0,
+    "daily_summary_sent": false
   }
 }
