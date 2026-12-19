@@ -265,7 +265,7 @@
   },
   "Amazon": {
     "date": "2026-12-18",
-    "today_max_jobs": 2079,
+    "today_max_jobs": 2099,
     "today_last_error": null,
     "historical_max_jobs": 2133,
     "consecutive_bad_days": 0,
@@ -273,7 +273,7 @@
   },
   "Roblox": {
     "date": "2026-12-18",
-    "today_max_jobs": 257,
+    "today_max_jobs": 260,
     "today_last_error": null,
     "historical_max_jobs": 277,
     "consecutive_bad_days": 0,
@@ -297,7 +297,7 @@
   },
   "Airbnb": {
     "date": "2026-12-18",
-    "today_max_jobs": 184,
+    "today_max_jobs": 189,
     "today_last_error": null,
     "historical_max_jobs": 217,
     "consecutive_bad_days": 0,
@@ -345,17 +345,17 @@
   },
   "OpenAI": {
     "date": "2026-12-18",
-    "today_max_jobs": 903,
+    "today_max_jobs": 909,
     "today_last_error": null,
-    "historical_max_jobs": 905,
+    "historical_max_jobs": 909,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Anthropic": {
     "date": "2026-12-18",
-    "today_max_jobs": 722,
+    "today_max_jobs": 728,
     "today_last_error": null,
-    "historical_max_jobs": 722,
+    "historical_max_jobs": 728,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -449,8 +449,8 @@
   },
   "LinkedIn": {
     "date": "2026-12-18",
-    "today_max_jobs": 0,
-    "today_last_error": "LinkedIn: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?f_C=1337&keywords=intern&location=United+States&start=0",
+    "today_max_jobs": 4,
+    "today_last_error": null,
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -481,7 +481,7 @@
   },
   "Nuro": {
     "date": "2026-12-18",
-    "today_max_jobs": 91,
+    "today_max_jobs": 92,
     "today_last_error": null,
     "historical_max_jobs": 111,
     "consecutive_bad_days": 0,
@@ -489,7 +489,7 @@
   },
   "Aurora": {
     "date": "2026-12-18",
-    "today_max_jobs": 80,
+    "today_max_jobs": 82,
     "today_last_error": null,
     "historical_max_jobs": 106,
     "consecutive_bad_days": 0,
@@ -497,9 +497,9 @@
   },
   "Skydio": {
     "date": "2026-12-18",
-    "today_max_jobs": 196,
+    "today_max_jobs": 197,
     "today_last_error": null,
-    "historical_max_jobs": 196,
+    "historical_max_jobs": 197,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -530,7 +530,7 @@
   "Boston Dynamics": {
     "date": "2026-12-18",
     "today_max_jobs": 98,
-    "today_last_error": null,
+    "today_last_error": "Boston Dynamics: Boston Dynamics returned no job cards on page 1",
     "historical_max_jobs": 98,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -609,7 +609,7 @@
   },
   "Saronic": {
     "date": "2026-12-18",
-    "today_max_jobs": 323,
+    "today_max_jobs": 324,
     "today_last_error": null,
     "historical_max_jobs": 325,
     "consecutive_bad_days": 0,
@@ -673,7 +673,7 @@
   },
   "Cohere": {
     "date": "2026-12-18",
-    "today_max_jobs": 132,
+    "today_max_jobs": 134,
     "today_last_error": null,
     "historical_max_jobs": 152,
     "consecutive_bad_days": 0,
@@ -737,7 +737,7 @@
   },
   "Salesforce": {
     "date": "2026-12-18",
-    "today_max_jobs": 679,
+    "today_max_jobs": 680,
     "today_last_error": null,
     "historical_max_jobs": 720,
     "consecutive_bad_days": 0,
@@ -745,7 +745,7 @@
   },
   "Snowflake": {
     "date": "2026-12-18",
-    "today_max_jobs": 402,
+    "today_max_jobs": 404,
     "today_last_error": null,
     "historical_max_jobs": 419,
     "consecutive_bad_days": 0,
@@ -769,9 +769,9 @@
   },
   "SpaceX": {
     "date": "2026-12-18",
-    "today_max_jobs": 3578,
+    "today_max_jobs": 3584,
     "today_last_error": null,
-    "historical_max_jobs": 3578,
+    "historical_max_jobs": 3584,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -921,7 +921,7 @@
   },
   "Standard Bots": {
     "date": "2026-12-18",
-    "today_max_jobs": 22,
+    "today_max_jobs": 23,
     "today_last_error": null,
     "historical_max_jobs": 39,
     "consecutive_bad_days": 0,
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2026-12-18",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fba94646b10>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f631496c390>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -1049,7 +1049,7 @@
   },
   "Suno": {
     "date": "2026-12-18",
-    "today_max_jobs": 43,
+    "today_max_jobs": 44,
     "today_last_error": null,
     "historical_max_jobs": 74,
     "consecutive_bad_days": 0,
@@ -1137,7 +1137,7 @@
   },
   "Bedrock Robotics": {
     "date": "2026-12-18",
-    "today_max_jobs": 64,
+    "today_max_jobs": 65,
     "today_last_error": null,
     "historical_max_jobs": 66,
     "consecutive_bad_days": 0,
@@ -1234,7 +1234,7 @@
   "Rivian": {
     "date": "2026-12-18",
     "today_max_jobs": 0,
-    "today_last_error": "Rivian: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rivian.com', port=443) at 0x7fba947dfb90>, 'Connection to careers.rivian.com timed out. (connect timeout=45)'))",
+    "today_last_error": "Rivian: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rivian.com', port=443) at 0x7f633253fbd0>, 'Connection to careers.rivian.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1022,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -1274,7 +1274,7 @@
   "Keysight": {
     "date": "2026-12-18",
     "today_max_jobs": 0,
-    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7fba94230050>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
+    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7f63287a0e90>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 795,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -1324,11 +1324,11 @@
     "nvidia.wd5.myworkdayjobs.com": 1797645158.3629568,
     "broadcom.wd1.myworkdayjobs.com": 1797645158.3722904,
     "marvell.wd1.myworkdayjobs.com": 1797645158.378467,
-    "www.linkedin.com": 1797624459.021292,
     "cadence.wd1.myworkdayjobs.com": 1797645160.0282695,
     "altera.wd1.myworkdayjobs.com": 1797645160.7555437,
     "microchiphr.wd5.myworkdayjobs.com": 1797645160.8252416,
     "latticesemi.wd5.myworkdayjobs.com": 1797645160.828592,
-    "bostondynamics.wd1.myworkdayjobs.com": 1797645583.586805
+    "bostondynamics.wd1.myworkdayjobs.com": 1797645583.586805,
+    "www.linkedin.com": 1797641919.8084326
   }
 }
