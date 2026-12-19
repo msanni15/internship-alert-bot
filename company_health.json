@@ -209,26 +209,26 @@
   },
   "Intel": {
     "date": "2026-12-19",
-    "today_max_jobs": 0,
-    "today_last_error": "Intel: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
+    "today_max_jobs": 40,
+    "today_last_error": null,
     "historical_max_jobs": 534,
-    "consecutive_bad_days": 1,
+    "consecutive_bad_days": 0,
     "alerted": false
   },
   "Broadcom": {
     "date": "2026-12-19",
-    "today_max_jobs": 0,
-    "today_last_error": "Broadcom: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
+    "today_max_jobs": 60,
+    "today_last_error": null,
     "historical_max_jobs": 412,
-    "consecutive_bad_days": 1,
+    "consecutive_bad_days": 0,
     "alerted": false
   },
   "Marvell": {
     "date": "2026-12-19",
-    "today_max_jobs": 0,
-    "today_last_error": "Marvell: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
+    "today_max_jobs": 40,
+    "today_last_error": null,
     "historical_max_jobs": 471,
-    "consecutive_bad_days": 1,
+    "consecutive_bad_days": 0,
     "alerted": false
   },
   "Google Silicon": {
@@ -329,7 +329,7 @@
   },
   "Snap": {
     "date": "2026-12-19",
-    "today_max_jobs": 188,
+    "today_max_jobs": 189,
     "today_last_error": null,
     "historical_max_jobs": 221,
     "consecutive_bad_days": 0,
@@ -737,7 +737,7 @@
   },
   "Salesforce": {
     "date": "2026-12-19",
-    "today_max_jobs": 660,
+    "today_max_jobs": 681,
     "today_last_error": null,
     "historical_max_jobs": 720,
     "consecutive_bad_days": 0,
@@ -793,11 +793,11 @@
   },
   "Cadence": {
     "date": "2026-12-19",
-    "today_max_jobs": 0,
-    "today_last_error": "Cadence: 429 Client Error: Too Many Requests for url: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/external_careers/jobs",
+    "today_max_jobs": 20,
+    "today_last_error": null,
     "historical_max_jobs": 541,
-    "consecutive_bad_days": 2,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Pony.ai": {
     "date": "2026-12-19",
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2026-12-19",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f0710af5dd0>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fdf080f32d0>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 1,
     "alerted": false
@@ -1234,7 +1234,7 @@
   "Rivian": {
     "date": "2026-12-19",
     "today_max_jobs": 0,
-    "today_last_error": "Rivian: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rivian.com', port=443) at 0x7f0710977310>, 'Connection to careers.rivian.com timed out. (connect timeout=45)'))",
+    "today_last_error": "Rivian: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rivian.com', port=443) at 0x7fdf08070cd0>, 'Connection to careers.rivian.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1022,
     "consecutive_bad_days": 1,
     "alerted": false
@@ -1265,16 +1265,16 @@
   },
   "Altera": {
     "date": "2026-12-19",
-    "today_max_jobs": 0,
-    "today_last_error": "Altera: 429 Client Error: Too Many Requests for url: https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/Altera/jobs",
+    "today_max_jobs": 20,
+    "today_last_error": null,
     "historical_max_jobs": 20,
-    "consecutive_bad_days": 7,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Keysight": {
     "date": "2026-12-19",
     "today_max_jobs": 0,
-    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7f07109443d0>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
+    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7fdef8f04d50>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 795,
     "consecutive_bad_days": 1,
     "alerted": false
@@ -1320,14 +1320,14 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "broadcom.wd1.myworkdayjobs.com": 1797694065.3981922,
-    "intel.wd1.myworkdayjobs.com": 1797694065.4081986,
-    "nvidia.wd5.myworkdayjobs.com": 1797694065.4141974,
-    "marvell.wd1.myworkdayjobs.com": 1797694065.4169297,
-    "cadence.wd1.myworkdayjobs.com": 1797694067.5237465,
-    "altera.wd1.myworkdayjobs.com": 1797694068.4340606,
-    "latticesemi.wd5.myworkdayjobs.com": 1797694068.4728804,
-    "microchiphr.wd5.myworkdayjobs.com": 1797694068.5024974,
-    "www.linkedin.com": 1797673368.9142237
+    "nvidia.wd5.myworkdayjobs.com": 1797721966.6781065,
+    "latticesemi.wd5.myworkdayjobs.com": 1797721969.5537338,
+    "microchiphr.wd5.myworkdayjobs.com": 1797721969.6209743,
+    "www.linkedin.com": 1797701269.9343724,
+    "cadence.wd1.myworkdayjobs.com": 1797721969.9921274,
+    "marvell.wd1.myworkdayjobs.com": 1797721970.0026157,
+    "intel.wd1.myworkdayjobs.com": 1797721970.3898854,
+    "broadcom.wd1.myworkdayjobs.com": 1797721970.775513,
+    "altera.wd1.myworkdayjobs.com": 1797721970.9772217
   }
 }
