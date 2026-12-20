@@ -450,16 +450,16 @@
   "LinkedIn": {
     "date": "2026-12-20",
     "today_max_jobs": 0,
-    "today_last_error": "LinkedIn: LinkedIn pagination repeated job IDs",
+    "today_last_error": "LinkedIn: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?f_C=1337&keywords=intern&location=United+States&start=0",
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "1X": {
     "date": "2026-12-20",
-    "today_max_jobs": 142,
+    "today_max_jobs": 143,
     "today_last_error": null,
-    "historical_max_jobs": 142,
+    "historical_max_jobs": 143,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2026-12-20",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f7ad0b57210>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f84e8998310>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 2,
     "alerted": true
@@ -1234,7 +1234,7 @@
   "Rivian": {
     "date": "2026-12-20",
     "today_max_jobs": 0,
-    "today_last_error": "Rivian: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rivian.com', port=443) at 0x7f7ad09489d0>, 'Connection to careers.rivian.com timed out. (connect timeout=45)'))",
+    "today_last_error": "Rivian: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rivian.com', port=443) at 0x7f84e8973710>, 'Connection to careers.rivian.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1022,
     "consecutive_bad_days": 2,
     "alerted": true
@@ -1274,7 +1274,7 @@
   "Keysight": {
     "date": "2026-12-20",
     "today_max_jobs": 0,
-    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7f7ad0b4eb50>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
+    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7f84fc1c7050>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 795,
     "consecutive_bad_days": 2,
     "alerted": true
@@ -1320,13 +1320,14 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "nvidia.wd5.myworkdayjobs.com": 1797792044.4087996,
-    "marvell.wd1.myworkdayjobs.com": 1797792044.463989,
-    "intel.wd1.myworkdayjobs.com": 1797792044.4760394,
-    "broadcom.wd1.myworkdayjobs.com": 1797792044.4780636,
-    "cadence.wd1.myworkdayjobs.com": 1797792046.240964,
-    "altera.wd1.myworkdayjobs.com": 1797792047.6204205,
-    "microchiphr.wd5.myworkdayjobs.com": 1797792047.690688,
-    "latticesemi.wd5.myworkdayjobs.com": 1797792047.7127523
+    "intel.wd1.myworkdayjobs.com": 1797816311.9355958,
+    "nvidia.wd5.myworkdayjobs.com": 1797816311.9501355,
+    "broadcom.wd1.myworkdayjobs.com": 1797816312.0123184,
+    "marvell.wd1.myworkdayjobs.com": 1797816312.0600038,
+    "www.linkedin.com": 1797795612.942624,
+    "cadence.wd1.myworkdayjobs.com": 1797816314.4799976,
+    "altera.wd1.myworkdayjobs.com": 1797816315.718705,
+    "latticesemi.wd5.myworkdayjobs.com": 1797816315.7288942,
+    "microchiphr.wd5.myworkdayjobs.com": 1797816315.730065
   }
 }
