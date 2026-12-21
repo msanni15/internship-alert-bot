@@ -450,7 +450,7 @@
   "LinkedIn": {
     "date": "2026-12-20",
     "today_max_jobs": 0,
-    "today_last_error": "LinkedIn: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?f_C=1337&keywords=intern&location=United+States&start=0",
+    "today_last_error": "LinkedIn: LinkedIn pagination repeated job IDs",
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -745,7 +745,7 @@
   },
   "Snowflake": {
     "date": "2026-12-20",
-    "today_max_jobs": 404,
+    "today_max_jobs": 405,
     "today_last_error": null,
     "historical_max_jobs": 419,
     "consecutive_bad_days": 0,
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2026-12-20",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f84e8998310>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f0b3413ef90>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 2,
     "alerted": true
@@ -1234,7 +1234,7 @@
   "Rivian": {
     "date": "2026-12-20",
     "today_max_jobs": 0,
-    "today_last_error": "Rivian: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rivian.com', port=443) at 0x7f84e8973710>, 'Connection to careers.rivian.com timed out. (connect timeout=45)'))",
+    "today_last_error": "Rivian: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.rivian.com', port=443) at 0x7f0b342bc210>, 'Connection to careers.rivian.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1022,
     "consecutive_bad_days": 2,
     "alerted": true
@@ -1274,7 +1274,7 @@
   "Keysight": {
     "date": "2026-12-20",
     "today_max_jobs": 0,
-    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7f84fc1c7050>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
+    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7f0b34308610>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 795,
     "consecutive_bad_days": 2,
     "alerted": true
@@ -1324,7 +1324,6 @@
     "nvidia.wd5.myworkdayjobs.com": 1797816311.9501355,
     "broadcom.wd1.myworkdayjobs.com": 1797816312.0123184,
     "marvell.wd1.myworkdayjobs.com": 1797816312.0600038,
-    "www.linkedin.com": 1797795612.942624,
     "cadence.wd1.myworkdayjobs.com": 1797816314.4799976,
     "altera.wd1.myworkdayjobs.com": 1797816315.718705,
     "latticesemi.wd5.myworkdayjobs.com": 1797816315.7288942,
