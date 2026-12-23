@@ -49,7 +49,7 @@
   },
   "IMC": {
     "date": "2026-12-22",
-    "today_max_jobs": 142,
+    "today_max_jobs": 143,
     "today_last_error": null,
     "historical_max_jobs": 177,
     "consecutive_bad_days": 0,
@@ -153,7 +153,7 @@
   },
   "Virtu Financial": {
     "date": "2026-12-22",
-    "today_max_jobs": 40,
+    "today_max_jobs": 41,
     "today_last_error": null,
     "historical_max_jobs": 51,
     "consecutive_bad_days": 0,
@@ -265,7 +265,7 @@
   },
   "Amazon": {
     "date": "2026-12-22",
-    "today_max_jobs": 2069,
+    "today_max_jobs": 2070,
     "today_last_error": null,
     "historical_max_jobs": 2133,
     "consecutive_bad_days": 0,
@@ -297,7 +297,7 @@
   },
   "Airbnb": {
     "date": "2026-12-22",
-    "today_max_jobs": 194,
+    "today_max_jobs": 196,
     "today_last_error": null,
     "historical_max_jobs": 217,
     "consecutive_bad_days": 0,
@@ -353,9 +353,9 @@
   },
   "Anthropic": {
     "date": "2026-12-22",
-    "today_max_jobs": 732,
+    "today_max_jobs": 736,
     "today_last_error": null,
-    "historical_max_jobs": 732,
+    "historical_max_jobs": 736,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -425,9 +425,9 @@
   },
   "Robinhood": {
     "date": "2026-12-22",
-    "today_max_jobs": 218,
+    "today_max_jobs": 219,
     "today_last_error": null,
-    "historical_max_jobs": 218,
+    "historical_max_jobs": 219,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -449,7 +449,7 @@
   },
   "LinkedIn": {
     "date": "2026-12-22",
-    "today_max_jobs": 10,
+    "today_max_jobs": 64,
     "today_last_error": null,
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
@@ -473,15 +473,15 @@
   },
   "Zoox": {
     "date": "2026-12-22",
-    "today_max_jobs": 280,
+    "today_max_jobs": 282,
     "today_last_error": null,
-    "historical_max_jobs": 280,
+    "historical_max_jobs": 282,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Nuro": {
     "date": "2026-12-22",
-    "today_max_jobs": 95,
+    "today_max_jobs": 97,
     "today_last_error": null,
     "historical_max_jobs": 111,
     "consecutive_bad_days": 0,
@@ -609,9 +609,9 @@
   },
   "Saronic": {
     "date": "2026-12-22",
-    "today_max_jobs": 339,
+    "today_max_jobs": 341,
     "today_last_error": null,
-    "historical_max_jobs": 339,
+    "historical_max_jobs": 341,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -657,7 +657,7 @@
   },
   "Apptronik": {
     "date": "2026-12-22",
-    "today_max_jobs": 81,
+    "today_max_jobs": 82,
     "today_last_error": null,
     "historical_max_jobs": 91,
     "consecutive_bad_days": 0,
@@ -777,9 +777,9 @@
   },
   "Rocket Lab": {
     "date": "2026-12-22",
-    "today_max_jobs": 575,
+    "today_max_jobs": 589,
     "today_last_error": null,
-    "historical_max_jobs": 586,
+    "historical_max_jobs": 589,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -857,7 +857,7 @@
   },
   "Wing": {
     "date": "2026-12-22",
-    "today_max_jobs": 42,
+    "today_max_jobs": 44,
     "today_last_error": null,
     "historical_max_jobs": 57,
     "consecutive_bad_days": 0,
@@ -937,7 +937,7 @@
   },
   "Thinking Machines Lab": {
     "date": "2026-12-22",
-    "today_max_jobs": 53,
+    "today_max_jobs": 54,
     "today_last_error": null,
     "historical_max_jobs": 60,
     "consecutive_bad_days": 0,
@@ -978,16 +978,16 @@
   "AMD": {
     "date": "2026-12-22",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f72b0cd58d0>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f0378f5ee50>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 4,
     "alerted": true
   },
   "Cognition": {
     "date": "2026-12-22",
-    "today_max_jobs": 185,
+    "today_max_jobs": 188,
     "today_last_error": null,
-    "historical_max_jobs": 185,
+    "historical_max_jobs": 188,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -1241,7 +1241,7 @@
   },
   "Astranis": {
     "date": "2026-12-22",
-    "today_max_jobs": 141,
+    "today_max_jobs": 143,
     "today_last_error": null,
     "historical_max_jobs": 166,
     "consecutive_bad_days": 0,
@@ -1274,7 +1274,7 @@
   "Keysight": {
     "date": "2026-12-22",
     "today_max_jobs": 0,
-    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7f72b0cd5950>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
+    "today_last_error": "Keysight: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7f0378f21dd0>, 'Connection to jobs.keysight.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 795,
     "consecutive_bad_days": 4,
     "alerted": true
@@ -1320,14 +1320,14 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "intel.wd1.myworkdayjobs.com": 1797989331.3131487,
-    "nvidia.wd5.myworkdayjobs.com": 1797989331.3158965,
-    "broadcom.wd1.myworkdayjobs.com": 1797989331.3170757,
-    "marvell.wd1.myworkdayjobs.com": 1797989331.3383412,
-    "cadence.wd1.myworkdayjobs.com": 1797989333.5333292,
-    "altera.wd1.myworkdayjobs.com": 1797989334.557891,
-    "latticesemi.wd5.myworkdayjobs.com": 1797989334.8517942,
-    "microchiphr.wd5.myworkdayjobs.com": 1797989334.8520794,
-    "www.linkedin.com": 1797968635.9551878
+    "nvidia.wd5.myworkdayjobs.com": 1798010981.708198,
+    "intel.wd1.myworkdayjobs.com": 1798010981.8322425,
+    "broadcom.wd1.myworkdayjobs.com": 1798010981.8685846,
+    "marvell.wd1.myworkdayjobs.com": 1798010981.882816,
+    "cadence.wd1.myworkdayjobs.com": 1798010984.515365,
+    "altera.wd1.myworkdayjobs.com": 1798010986.2667806,
+    "latticesemi.wd5.myworkdayjobs.com": 1798010986.385116,
+    "microchiphr.wd5.myworkdayjobs.com": 1798010986.3948293,
+    "www.linkedin.com": 1797990301.0029747
   }
 }
