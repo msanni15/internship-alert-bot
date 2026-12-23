@@ -7162,5 +7162,53 @@
     "title": "Summer 2027 AI Engineer Intern",
     "url": "https://careers.synopsys.com/job/sunnyvale/summer-2027-ai-engineer-intern/44408/104940132112",
     "updated_at": "2026-12-21"
+  },
+  "custom/gresearch:G-Research:https://www.gresearch.com/vacancies/infrastructure-software-engineering-internship/": {
+    "company": "G-Research",
+    "title": "Infrastructure Software Engineering Internship",
+    "url": "https://www.gresearch.com/vacancies/infrastructure-software-engineering-internship/",
+    "updated_at": ""
+  },
+  "custom/gresearch:G-Research:https://www.gresearch.com/vacancies/machine-learning-research-internship/": {
+    "company": "G-Research",
+    "title": "Machine Learning Research Internship",
+    "url": "https://www.gresearch.com/vacancies/machine-learning-research-internship/",
+    "updated_at": ""
+  },
+  "custom/gresearch:G-Research:https://www.gresearch.com/vacancies/quant-research-internship/": {
+    "company": "G-Research",
+    "title": "Quant Research Internship",
+    "url": "https://www.gresearch.com/vacancies/quant-research-internship/",
+    "updated_at": ""
+  },
+  "custom/gresearch:G-Research:https://www.gresearch.com/vacancies/data-science-internship/": {
+    "company": "G-Research",
+    "title": "Data Science Internship",
+    "url": "https://www.gresearch.com/vacancies/data-science-internship/",
+    "updated_at": ""
+  },
+  "custom/gresearch:G-Research:https://www.gresearch.com/vacancies/architecture-and-innovation-software-engineering-internship/": {
+    "company": "G-Research",
+    "title": "Architecture and Innovation Software Engineering Internship",
+    "url": "https://www.gresearch.com/vacancies/architecture-and-innovation-software-engineering-internship/",
+    "updated_at": ""
+  },
+  "custom/gresearch:G-Research:https://www.gresearch.com/vacancies/machine-learning-engineer-intern/": {
+    "company": "G-Research",
+    "title": "Machine Learning Engineer Internship",
+    "url": "https://www.gresearch.com/vacancies/machine-learning-engineer-intern/",
+    "updated_at": ""
+  },
+  "custom/gresearch:G-Research:https://www.gresearch.com/vacancies/software-engineering-intern/": {
+    "company": "G-Research",
+    "title": "Software Engineering Internship",
+    "url": "https://www.gresearch.com/vacancies/software-engineering-intern/",
+    "updated_at": ""
+  },
+  "custom/synopsys:Synopsys:104956741600": {
+    "company": "Synopsys",
+    "title": "Summer 2027: Agentic AI for Digital Implementation Intern",
+    "url": "https://careers.synopsys.com/job/sunnyvale/summer-2027-agentic-ai-for-digital-implementation-intern/44408/104956741600",
+    "updated_at": "2026-12-21"
   }
 }
