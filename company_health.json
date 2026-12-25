@@ -202,7 +202,7 @@
   "NVIDIA": {
     "date": "2026-12-24",
     "today_max_jobs": 20,
-    "today_last_error": null,
+    "today_last_error": "NVIDIA: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
     "historical_max_jobs": 440,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -313,7 +313,7 @@
   },
   "DoorDash": {
     "date": "2026-12-24",
-    "today_max_jobs": 394,
+    "today_max_jobs": 395,
     "today_last_error": null,
     "historical_max_jobs": 475,
     "consecutive_bad_days": 0,
@@ -321,7 +321,7 @@
   },
   "Pinterest": {
     "date": "2026-12-24",
-    "today_max_jobs": 133,
+    "today_max_jobs": 139,
     "today_last_error": null,
     "historical_max_jobs": 226,
     "consecutive_bad_days": 0,
@@ -329,7 +329,7 @@
   },
   "Snap": {
     "date": "2026-12-24",
-    "today_max_jobs": 189,
+    "today_max_jobs": 190,
     "today_last_error": null,
     "historical_max_jobs": 221,
     "consecutive_bad_days": 0,
@@ -449,8 +449,8 @@
   },
   "LinkedIn": {
     "date": "2026-12-24",
-    "today_max_jobs": 4,
-    "today_last_error": "LinkedIn: LinkedIn pagination repeated job IDs",
+    "today_max_jobs": 46,
+    "today_last_error": null,
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -673,7 +673,7 @@
   },
   "Cohere": {
     "date": "2026-12-24",
-    "today_max_jobs": 140,
+    "today_max_jobs": 141,
     "today_last_error": null,
     "historical_max_jobs": 152,
     "consecutive_bad_days": 0,
@@ -745,7 +745,7 @@
   },
   "Snowflake": {
     "date": "2026-12-24",
-    "today_max_jobs": 398,
+    "today_max_jobs": 399,
     "today_last_error": null,
     "historical_max_jobs": 419,
     "consecutive_bad_days": 0,
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2026-12-24",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f1c44ac69d0>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f93a4e8e490>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 6,
     "alerted": true
@@ -1065,7 +1065,7 @@
   },
   "Fireworks AI": {
     "date": "2026-12-24",
-    "today_max_jobs": 100,
+    "today_max_jobs": 101,
     "today_last_error": null,
     "historical_max_jobs": 105,
     "consecutive_bad_days": 0,
@@ -1320,13 +1320,14 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "broadcom.wd1.myworkdayjobs.com": 1798160387.413522,
-    "intel.wd1.myworkdayjobs.com": 1798160387.4676669,
-    "marvell.wd1.myworkdayjobs.com": 1798160387.4708781,
-    "nvidia.wd5.myworkdayjobs.com": 1798160389.5893512,
-    "cadence.wd1.myworkdayjobs.com": 1798160389.936905,
-    "altera.wd1.myworkdayjobs.com": 1798160391.290963,
-    "latticesemi.wd5.myworkdayjobs.com": 1798160391.3920074,
-    "microchiphr.wd5.myworkdayjobs.com": 1798160391.6607122
+    "nvidia.wd5.myworkdayjobs.com": 1798183719.813861,
+    "intel.wd1.myworkdayjobs.com": 1798183719.8268583,
+    "broadcom.wd1.myworkdayjobs.com": 1798183719.9038908,
+    "marvell.wd1.myworkdayjobs.com": 1798183719.9575088,
+    "cadence.wd1.myworkdayjobs.com": 1798183721.8902848,
+    "altera.wd1.myworkdayjobs.com": 1798183722.8185675,
+    "microchiphr.wd5.myworkdayjobs.com": 1798183722.8495975,
+    "latticesemi.wd5.myworkdayjobs.com": 1798183722.8523111,
+    "www.linkedin.com": 1798163031.9851243
   }
 }
