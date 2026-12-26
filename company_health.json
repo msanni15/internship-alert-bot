@@ -450,7 +450,7 @@
   "LinkedIn": {
     "date": "2026-12-25",
     "today_max_jobs": 20,
-    "today_last_error": null,
+    "today_last_error": "LinkedIn: LinkedIn pagination repeated job IDs",
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -737,7 +737,7 @@
   },
   "Salesforce": {
     "date": "2026-12-25",
-    "today_max_jobs": 582,
+    "today_max_jobs": 601,
     "today_last_error": null,
     "historical_max_jobs": 720,
     "consecutive_bad_days": 0,
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2026-12-25",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fba94920dd0>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f6dd8b7c890>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 7,
     "alerted": true
@@ -1320,14 +1320,13 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "nvidia.wd5.myworkdayjobs.com": 1798246357.143862,
-    "intel.wd1.myworkdayjobs.com": 1798246357.1720026,
-    "broadcom.wd1.myworkdayjobs.com": 1798246357.2059872,
-    "marvell.wd1.myworkdayjobs.com": 1798246357.2266624,
-    "cadence.wd1.myworkdayjobs.com": 1798246359.0036852,
-    "altera.wd1.myworkdayjobs.com": 1798246359.951015,
-    "latticesemi.wd5.myworkdayjobs.com": 1798246360.0251718,
-    "microchiphr.wd5.myworkdayjobs.com": 1798246360.083262,
-    "www.linkedin.com": 1798225662.9656374
+    "nvidia.wd5.myworkdayjobs.com": 1798269889.5699863,
+    "broadcom.wd1.myworkdayjobs.com": 1798269889.5961697,
+    "intel.wd1.myworkdayjobs.com": 1798269889.6408634,
+    "marvell.wd1.myworkdayjobs.com": 1798269889.6498857,
+    "cadence.wd1.myworkdayjobs.com": 1798269891.1190226,
+    "altera.wd1.myworkdayjobs.com": 1798269891.8455842,
+    "latticesemi.wd5.myworkdayjobs.com": 1798269891.876976,
+    "microchiphr.wd5.myworkdayjobs.com": 1798269891.8837564
   }
 }
