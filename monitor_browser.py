@@ -3,7 +3,7 @@ import re
 import time
 from urllib.parse import urljoin
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import TimeoutError as PlaywrightTimeoutError, sync_playwright
 
 from monitor import (
     DEBUG_JOBS,
@@ -477,7 +477,13 @@ def fetch_eightfold_browser_jobs(page, company, token):
 
     for search_term in SEARCH_TERMS:
         url = f"{token}?query={search_term}"
-        goto_checked(page, url)
+        try:
+            goto_checked(page, url)
+        except PlaywrightTimeoutError:
+            # Background requests can keep the page from going idle after the
+            # listings have rendered. Only a page without listings has failed.
+            if page.query_selector("a[href*='/careers/job/']") is None:
+                raise
         page.wait_for_timeout(2500)
         dismiss_eightfold_cookie_banner(page)
 

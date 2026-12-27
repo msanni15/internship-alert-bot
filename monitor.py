@@ -1673,7 +1673,9 @@ def fetch_linkedin_jobs(company, token):
                 if not count:
                     break
                 ids = {job["id"] for job in jobs}
-                if query_ids & ids:
+                # Listings can shift between pages, so some overlap is normal.
+                # A page with nothing new means pagination is stuck.
+                if ids <= query_ids:
                     raise ValueError("LinkedIn pagination repeated job IDs")
                 query_ids.update(ids)
                 clean_jobs.update((job["id"], job) for job in jobs)
@@ -1972,6 +1974,13 @@ def evaluate_alert(job, seen_jobs, *, api_checks):
 
     if api_checks:
         result["application_link"] = application_link_status(job.get("url", ""))
+        if result["application_link"] == "missing" and job["source"] == "greenhouse":
+            # Some employers' own pages 404 for every role (Wing) while the
+            # Greenhouse application form is still live.
+            form_url = f"https://job-boards.greenhouse.io/embed/job_app?for={job['token']}&token={job['id']}"
+            if application_link_status(form_url) == "reachable":
+                job["url"] = form_url
+                result["application_link"] = "reachable"
         if result["application_link"] == "missing":
             result["decision"] = "missing_application_link"
             return result
