@@ -20,6 +20,10 @@ COMPANIES_FILE = "companies.csv"
 SEEN_JOBS_FILE = "seen_jobs.json"
 DAILY_STATE_FILE = "daily_state.json"
 COMPANY_HEALTH_FILE = "company_health.json"
+# Written by workday_snapshot.py on a home computer. Workday rejects most GitHub runs.
+WORKDAY_SNAPSHOT_FILE = "workday_snapshot.json"
+WORKDAY_SNAPSHOT_MAX_AGE = timedelta(hours=12)
+SNAPSHOT_CHECK_DECISIONS = {"graduate_only", "missing_application_link", "would_alert"}
 
 TIMEZONE = "America/Los_Angeles"
 DAILY_SUMMARY_HOUR = 23
@@ -1976,6 +1980,24 @@ def evaluate_alert(job, seen_jobs, *, api_checks):
     return result
 
 
+def load_workday_snapshot():
+    data = load_json_file(WORKDAY_SNAPSHOT_FILE, {})
+    companies = data.get("companies", {}) if isinstance(data, dict) else {}
+    oldest = datetime.now(timezone.utc) - WORKDAY_SNAPSHOT_MAX_AGE
+    return {
+        company: entry["jobs"]
+        for company, entry in companies.items()
+        if datetime.fromisoformat(entry["fetched_at"]) >= oldest
+    }
+
+
+def evaluate_snapshot_job(job, seen_jobs):
+    result = evaluate_alert(job, seen_jobs, api_checks=False)
+    if result["decision"] == "would_alert":
+        result.update(job.get("snapshot_check", {}))
+    return result
+
+
 def fetch_one_company(row):
     # Pure I/O, no shared state - safe to run concurrently. Each company's
     # ATS calls its own host, and requests.get() manages its own connection
@@ -1986,7 +2008,8 @@ def fetch_one_company(row):
         return row, None, error
 
 
-def find_new_jobs(companies, seen_jobs):
+def find_new_jobs(companies, seen_jobs, snapshot=None):
+    snapshot = snapshot or {}
     new_jobs = []
     errors = []
     company_results = []
@@ -2004,8 +2027,15 @@ def find_new_jobs(companies, seen_jobs):
     # instead of stacking it - executor.map preserves company order in the
     # results, so everything below (seen_jobs, matched_keywords, sorting)
     # is untouched and runs single-threaded exactly as before.
+    def fetch(row):
+        company = row.get("company", "").strip()
+        if row.get("ats_type", "").strip().lower() == "workday" and company in snapshot:
+            print(f"{company}: using the Workday check from the home computer")
+            return row, snapshot[company], None
+        return fetch_one_company(row)
+
     with concurrent.futures.ThreadPoolExecutor(max_workers=20) as executor:
-        fetch_results = list(executor.map(fetch_one_company, companies))
+        fetch_results = list(executor.map(fetch, companies))
 
     for row, jobs, error in fetch_results:
         company = row.get("company", "").strip()
@@ -2034,7 +2064,10 @@ def find_new_jobs(companies, seen_jobs):
             if DEBUG_JOBS:
                 print(f"JOB: {job['company']} | {job.get('title', '')} | {job.get('location', '')}")
 
-            result = evaluate_alert(job, seen_jobs, api_checks=True)
+            if job["source"] == "workday" and company in snapshot:
+                result = evaluate_snapshot_job(job, seen_jobs)
+            else:
+                result = evaluate_alert(job, seen_jobs, api_checks=True)
             decision = result["decision"]
             if decision == "graduate_only" and result["graduate_requirement"] == "required":
                 print(f"GRADUATE ONLY (skipping): {company} - {job['title']}")
@@ -2315,7 +2348,9 @@ def main():
     company_health = load_company_health()
     restore_rate_limit_cooldowns(company_health)
 
-    new_jobs, errors, stats, company_results = find_new_jobs(companies, seen_jobs)
+    new_jobs, errors, stats, company_results = find_new_jobs(
+        companies, seen_jobs, load_workday_snapshot()
+    )
 
     newly_flagged = update_company_health(company_health, company_results)
 

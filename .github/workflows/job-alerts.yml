@@ -30,6 +30,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Get Workday results from the home computer
+        run: |
+          if git fetch --depth 1 origin workday-snapshot; then
+            git show FETCH_HEAD:workday_snapshot.json > workday_snapshot.json
+          fi
+        continue-on-error: true
+
       - name: Run job monitor
         run: python monitor.py
         env:
