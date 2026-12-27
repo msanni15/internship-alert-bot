@@ -202,7 +202,7 @@
   "NVIDIA": {
     "date": "2026-12-27",
     "today_max_jobs": 1334,
-    "today_last_error": null,
+    "today_last_error": "NVIDIA: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
     "historical_max_jobs": 1371,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -210,7 +210,7 @@
   "Intel": {
     "date": "2026-12-27",
     "today_max_jobs": 794,
-    "today_last_error": null,
+    "today_last_error": "Intel: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
     "historical_max_jobs": 794,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -218,7 +218,7 @@
   "Broadcom": {
     "date": "2026-12-27",
     "today_max_jobs": 548,
-    "today_last_error": null,
+    "today_last_error": "Broadcom: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
     "historical_max_jobs": 548,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -289,7 +289,7 @@
   },
   "Stripe": {
     "date": "2026-12-27",
-    "today_max_jobs": 721,
+    "today_max_jobs": 722,
     "today_last_error": null,
     "historical_max_jobs": 793,
     "consecutive_bad_days": 0,
@@ -794,7 +794,7 @@
   "Cadence": {
     "date": "2026-12-27",
     "today_max_jobs": 528,
-    "today_last_error": null,
+    "today_last_error": "Cadence: 429 Client Error: Too Many Requests for url: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/external_careers/jobs",
     "historical_max_jobs": 541,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2026-12-27",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f5724caee10>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f85a09a9d50>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 9,
     "alerted": true
@@ -1266,7 +1266,7 @@
   "Altera": {
     "date": "2026-12-27",
     "today_max_jobs": 179,
-    "today_last_error": null,
+    "today_last_error": "Altera: 429 Client Error: Too Many Requests for url: https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/Altera/jobs",
     "historical_max_jobs": 179,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -1298,7 +1298,7 @@
   "Lattice Semiconductor": {
     "date": "2026-12-27",
     "today_max_jobs": 179,
-    "today_last_error": null,
+    "today_last_error": "Lattice Semiconductor: 429 Client Error: Too Many Requests for url: https://latticesemi.wd5.myworkdayjobs.com/wday/cxs/latticesemi/latticesemiconductorscareers/jobs",
     "historical_max_jobs": 179,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -1306,7 +1306,7 @@
   "Microchip Technology": {
     "date": "2026-12-27",
     "today_max_jobs": 531,
-    "today_last_error": null,
+    "today_last_error": "Microchip Technology: 429 Client Error: Too Many Requests for url: https://microchiphr.wd5.myworkdayjobs.com/wday/cxs/microchiphr/External/jobs",
     "historical_max_jobs": 531,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -1320,7 +1320,14 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "marvell.wd1.myworkdayjobs.com": 1798400542.5957346,
-    "www.linkedin.com": 1798379846.0104294
+    "intel.wd1.myworkdayjobs.com": 1798422820.7639112,
+    "nvidia.wd5.myworkdayjobs.com": 1798422820.7669287,
+    "marvell.wd1.myworkdayjobs.com": 1798422820.7842653,
+    "broadcom.wd1.myworkdayjobs.com": 1798422820.7905145,
+    "www.linkedin.com": 1798402122.8809931,
+    "cadence.wd1.myworkdayjobs.com": 1798422822.9934235,
+    "altera.wd1.myworkdayjobs.com": 1798422824.281408,
+    "latticesemi.wd5.myworkdayjobs.com": 1798422824.3569646,
+    "microchiphr.wd5.myworkdayjobs.com": 1798422824.447113
   }
 }
