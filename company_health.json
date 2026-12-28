@@ -89,7 +89,7 @@
   },
   "Akuna Capital": {
     "date": "2026-12-28",
-    "today_max_jobs": 31,
+    "today_max_jobs": 32,
     "today_last_error": null,
     "historical_max_jobs": 42,
     "consecutive_bad_days": 0,
@@ -121,7 +121,7 @@
   },
   "Millennium": {
     "date": "2026-12-28",
-    "today_max_jobs": 109,
+    "today_max_jobs": 110,
     "today_last_error": null,
     "historical_max_jobs": 132,
     "consecutive_bad_days": 0,
@@ -137,7 +137,7 @@
   },
   "Voleon": {
     "date": "2026-12-28",
-    "today_max_jobs": 58,
+    "today_max_jobs": 59,
     "today_last_error": null,
     "historical_max_jobs": 65,
     "consecutive_bad_days": 0,
@@ -209,7 +209,7 @@
   },
   "Intel": {
     "date": "2026-12-28",
-    "today_max_jobs": 469,
+    "today_max_jobs": 789,
     "today_last_error": null,
     "historical_max_jobs": 794,
     "consecutive_bad_days": 0,
@@ -241,7 +241,7 @@
   },
   "Samsung Semiconductor": {
     "date": "2026-12-28",
-    "today_max_jobs": 64,
+    "today_max_jobs": 65,
     "today_last_error": null,
     "historical_max_jobs": 80,
     "consecutive_bad_days": 0,
@@ -265,7 +265,7 @@
   },
   "Amazon": {
     "date": "2026-12-28",
-    "today_max_jobs": 2006,
+    "today_max_jobs": 2009,
     "today_last_error": null,
     "historical_max_jobs": 2133,
     "consecutive_bad_days": 0,
@@ -329,7 +329,7 @@
   },
   "Snap": {
     "date": "2026-12-28",
-    "today_max_jobs": 189,
+    "today_max_jobs": 191,
     "today_last_error": null,
     "historical_max_jobs": 221,
     "consecutive_bad_days": 0,
@@ -353,7 +353,7 @@
   },
   "Anthropic": {
     "date": "2026-12-28",
-    "today_max_jobs": 737,
+    "today_max_jobs": 738,
     "today_last_error": null,
     "historical_max_jobs": 738,
     "consecutive_bad_days": 0,
@@ -409,7 +409,7 @@
   },
   "Rippling": {
     "date": "2026-12-28",
-    "today_max_jobs": 48,
+    "today_max_jobs": 57,
     "today_last_error": null,
     "historical_max_jobs": 88,
     "consecutive_bad_days": 0,
@@ -561,7 +561,7 @@
   },
   "Motional": {
     "date": "2026-12-28",
-    "today_max_jobs": 76,
+    "today_max_jobs": 77,
     "today_last_error": null,
     "historical_max_jobs": 84,
     "consecutive_bad_days": 0,
@@ -697,11 +697,11 @@
   },
   "Groq": {
     "date": "2026-12-28",
-    "today_max_jobs": 0,
-    "today_last_error": "Groq: 503 Server Error: Service Unavailable for url: https://jobs.gem.com/api/public/graphql/batch",
+    "today_max_jobs": 35,
+    "today_last_error": null,
     "historical_max_jobs": 42,
-    "consecutive_bad_days": 3,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Squarepoint Capital": {
     "date": "2026-12-28",
@@ -769,7 +769,7 @@
   },
   "SpaceX": {
     "date": "2026-12-28",
-    "today_max_jobs": 3616,
+    "today_max_jobs": 3629,
     "today_last_error": null,
     "historical_max_jobs": 3638,
     "consecutive_bad_days": 0,
@@ -793,7 +793,7 @@
   },
   "Cadence": {
     "date": "2026-12-28",
-    "today_max_jobs": 528,
+    "today_max_jobs": 529,
     "today_last_error": null,
     "historical_max_jobs": 541,
     "consecutive_bad_days": 0,
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2026-12-28",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fc90432ca10>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f013c80d590>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 10,
     "alerted": true
@@ -1017,7 +1017,7 @@
   },
   "ElevenLabs": {
     "date": "2026-12-28",
-    "today_max_jobs": 63,
+    "today_max_jobs": 65,
     "today_last_error": null,
     "historical_max_jobs": 256,
     "consecutive_bad_days": 0,
@@ -1041,7 +1041,7 @@
   },
   "Together AI": {
     "date": "2026-12-28",
-    "today_max_jobs": 81,
+    "today_max_jobs": 82,
     "today_last_error": null,
     "historical_max_jobs": 88,
     "consecutive_bad_days": 0,
@@ -1129,7 +1129,7 @@
   },
   "Bright Machines": {
     "date": "2026-12-28",
-    "today_max_jobs": 14,
+    "today_max_jobs": 15,
     "today_last_error": null,
     "historical_max_jobs": 18,
     "consecutive_bad_days": 0,
@@ -1153,7 +1153,7 @@
   },
   "Mujin": {
     "date": "2026-12-28",
-    "today_max_jobs": 88,
+    "today_max_jobs": 90,
     "today_last_error": null,
     "historical_max_jobs": 95,
     "consecutive_bad_days": 0,
@@ -1225,11 +1225,11 @@
   },
   "Chef Robotics": {
     "date": "2026-12-28",
-    "today_max_jobs": 0,
-    "today_last_error": "Chef Robotics: 503 Server Error: Service Unavailable for url: https://jobs.gem.com/api/public/graphql/batch",
+    "today_max_jobs": 5,
+    "today_last_error": null,
     "historical_max_jobs": 6,
-    "consecutive_bad_days": 3,
-    "alerted": true
+    "consecutive_bad_days": 0,
+    "alerted": false
   },
   "Rivian": {
     "date": "2026-12-28",
@@ -1241,7 +1241,7 @@
   },
   "Astranis": {
     "date": "2026-12-28",
-    "today_max_jobs": 143,
+    "today_max_jobs": 144,
     "today_last_error": null,
     "historical_max_jobs": 166,
     "consecutive_bad_days": 0,
@@ -1305,7 +1305,7 @@
   },
   "Microchip Technology": {
     "date": "2026-12-28",
-    "today_max_jobs": 340,
+    "today_max_jobs": 529,
     "today_last_error": null,
     "historical_max_jobs": 531,
     "consecutive_bad_days": 0,
@@ -1320,6 +1320,6 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "www.linkedin.com": 1798459957.743638
+    "www.linkedin.com": 1798498900.7241104
   }
 }
