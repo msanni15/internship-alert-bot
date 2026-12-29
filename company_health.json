@@ -153,7 +153,7 @@
   },
   "Virtu Financial": {
     "date": "2026-12-29",
-    "today_max_jobs": 39,
+    "today_max_jobs": 40,
     "today_last_error": null,
     "historical_max_jobs": 51,
     "consecutive_bad_days": 0,
@@ -201,7 +201,7 @@
   },
   "NVIDIA": {
     "date": "2026-12-29",
-    "today_max_jobs": 1343,
+    "today_max_jobs": 1359,
     "today_last_error": null,
     "historical_max_jobs": 1382,
     "consecutive_bad_days": 0,
@@ -209,7 +209,7 @@
   },
   "Intel": {
     "date": "2026-12-29",
-    "today_max_jobs": 20,
+    "today_max_jobs": 785,
     "today_last_error": null,
     "historical_max_jobs": 798,
     "consecutive_bad_days": 0,
@@ -217,7 +217,7 @@
   },
   "Broadcom": {
     "date": "2026-12-29",
-    "today_max_jobs": 20,
+    "today_max_jobs": 535,
     "today_last_error": null,
     "historical_max_jobs": 548,
     "consecutive_bad_days": 0,
@@ -225,7 +225,7 @@
   },
   "Marvell": {
     "date": "2026-12-29",
-    "today_max_jobs": 20,
+    "today_max_jobs": 445,
     "today_last_error": null,
     "historical_max_jobs": 471,
     "consecutive_bad_days": 0,
@@ -273,7 +273,7 @@
   },
   "Roblox": {
     "date": "2026-12-29",
-    "today_max_jobs": 252,
+    "today_max_jobs": 253,
     "today_last_error": null,
     "historical_max_jobs": 277,
     "consecutive_bad_days": 0,
@@ -289,7 +289,7 @@
   },
   "Stripe": {
     "date": "2026-12-29",
-    "today_max_jobs": 719,
+    "today_max_jobs": 720,
     "today_last_error": null,
     "historical_max_jobs": 793,
     "consecutive_bad_days": 0,
@@ -345,7 +345,7 @@
   },
   "OpenAI": {
     "date": "2026-12-29",
-    "today_max_jobs": 874,
+    "today_max_jobs": 875,
     "today_last_error": null,
     "historical_max_jobs": 909,
     "consecutive_bad_days": 0,
@@ -425,7 +425,7 @@
   },
   "Robinhood": {
     "date": "2026-12-29",
-    "today_max_jobs": 213,
+    "today_max_jobs": 218,
     "today_last_error": null,
     "historical_max_jobs": 219,
     "consecutive_bad_days": 0,
@@ -441,7 +441,7 @@
   },
   "Vercel": {
     "date": "2026-12-29",
-    "today_max_jobs": 81,
+    "today_max_jobs": 82,
     "today_last_error": null,
     "historical_max_jobs": 96,
     "consecutive_bad_days": 0,
@@ -769,7 +769,7 @@
   },
   "SpaceX": {
     "date": "2026-12-29",
-    "today_max_jobs": 3629,
+    "today_max_jobs": 3630,
     "today_last_error": null,
     "historical_max_jobs": 3638,
     "consecutive_bad_days": 0,
@@ -777,9 +777,9 @@
   },
   "Rocket Lab": {
     "date": "2026-12-29",
-    "today_max_jobs": 586,
+    "today_max_jobs": 598,
     "today_last_error": null,
-    "historical_max_jobs": 589,
+    "historical_max_jobs": 598,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -793,7 +793,7 @@
   },
   "Cadence": {
     "date": "2026-12-29",
-    "today_max_jobs": 20,
+    "today_max_jobs": 531,
     "today_last_error": null,
     "historical_max_jobs": 541,
     "consecutive_bad_days": 0,
@@ -905,7 +905,7 @@
   },
   "Path Robotics": {
     "date": "2026-12-29",
-    "today_max_jobs": 86,
+    "today_max_jobs": 88,
     "today_last_error": null,
     "historical_max_jobs": 88,
     "consecutive_bad_days": 0,
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2026-12-29",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fe294709d10>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f517cdc0f50>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 11,
     "alerted": true
@@ -1041,7 +1041,7 @@
   },
   "Together AI": {
     "date": "2026-12-29",
-    "today_max_jobs": 83,
+    "today_max_jobs": 84,
     "today_last_error": null,
     "historical_max_jobs": 88,
     "consecutive_bad_days": 0,
@@ -1065,7 +1065,7 @@
   },
   "Fireworks AI": {
     "date": "2026-12-29",
-    "today_max_jobs": 100,
+    "today_max_jobs": 101,
     "today_last_error": null,
     "historical_max_jobs": 105,
     "consecutive_bad_days": 0,
@@ -1265,9 +1265,9 @@
   },
   "Altera": {
     "date": "2026-12-29",
-    "today_max_jobs": 20,
+    "today_max_jobs": 180,
     "today_last_error": null,
-    "historical_max_jobs": 179,
+    "historical_max_jobs": 180,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -1305,7 +1305,7 @@
   },
   "Microchip Technology": {
     "date": "2026-12-29",
-    "today_max_jobs": 526,
+    "today_max_jobs": 527,
     "today_last_error": null,
     "historical_max_jobs": 531,
     "consecutive_bad_days": 0,
@@ -1320,6 +1320,6 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "www.linkedin.com": 1798566046.8175962
+    "www.linkedin.com": 1798588971.8757474
   }
 }
