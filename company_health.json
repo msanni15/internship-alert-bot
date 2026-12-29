@@ -49,7 +49,7 @@
   },
   "IMC": {
     "date": "2026-12-28",
-    "today_max_jobs": 139,
+    "today_max_jobs": 141,
     "today_last_error": null,
     "historical_max_jobs": 177,
     "consecutive_bad_days": 0,
@@ -121,7 +121,7 @@
   },
   "Millennium": {
     "date": "2026-12-28",
-    "today_max_jobs": 110,
+    "today_max_jobs": 111,
     "today_last_error": null,
     "historical_max_jobs": 132,
     "consecutive_bad_days": 0,
@@ -201,17 +201,17 @@
   },
   "NVIDIA": {
     "date": "2026-12-28",
-    "today_max_jobs": 1330,
+    "today_max_jobs": 1382,
     "today_last_error": null,
-    "historical_max_jobs": 1371,
+    "historical_max_jobs": 1382,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "Intel": {
     "date": "2026-12-28",
-    "today_max_jobs": 789,
+    "today_max_jobs": 798,
     "today_last_error": null,
-    "historical_max_jobs": 794,
+    "historical_max_jobs": 798,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -329,7 +329,7 @@
   },
   "Snap": {
     "date": "2026-12-28",
-    "today_max_jobs": 191,
+    "today_max_jobs": 192,
     "today_last_error": null,
     "historical_max_jobs": 221,
     "consecutive_bad_days": 0,
@@ -450,7 +450,7 @@
   "LinkedIn": {
     "date": "2026-12-28",
     "today_max_jobs": 4,
-    "today_last_error": null,
+    "today_last_error": "LinkedIn: LinkedIn pagination repeated job IDs",
     "historical_max_jobs": 117,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -793,7 +793,7 @@
   },
   "Cadence": {
     "date": "2026-12-28",
-    "today_max_jobs": 529,
+    "today_max_jobs": 531,
     "today_last_error": null,
     "historical_max_jobs": 541,
     "consecutive_bad_days": 0,
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2026-12-28",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f013c80d590>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f9ab0add410>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 10,
     "alerted": true
@@ -1225,7 +1225,7 @@
   },
   "Chef Robotics": {
     "date": "2026-12-28",
-    "today_max_jobs": 5,
+    "today_max_jobs": 6,
     "today_last_error": null,
     "historical_max_jobs": 6,
     "consecutive_bad_days": 0,
@@ -1265,7 +1265,7 @@
   },
   "Altera": {
     "date": "2026-12-28",
-    "today_max_jobs": 178,
+    "today_max_jobs": 179,
     "today_last_error": null,
     "historical_max_jobs": 179,
     "consecutive_bad_days": 0,
@@ -1318,8 +1318,5 @@
     "historical_max_jobs": 42,
     "consecutive_bad_days": 0,
     "alerted": false
-  },
-  "_rate_limit_cooldowns": {
-    "www.linkedin.com": 1798498900.7241104
   }
 }
