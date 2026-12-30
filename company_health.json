@@ -201,7 +201,7 @@
   },
   "NVIDIA": {
     "date": "2026-12-30",
-    "today_max_jobs": 1218,
+    "today_max_jobs": 1355,
     "today_last_error": null,
     "historical_max_jobs": 1394,
     "consecutive_bad_days": 0,
@@ -209,7 +209,7 @@
   },
   "Intel": {
     "date": "2026-12-30",
-    "today_max_jobs": 788,
+    "today_max_jobs": 790,
     "today_last_error": null,
     "historical_max_jobs": 798,
     "consecutive_bad_days": 0,
@@ -409,7 +409,7 @@
   },
   "Rippling": {
     "date": "2026-12-30",
-    "today_max_jobs": 57,
+    "today_max_jobs": 58,
     "today_last_error": null,
     "historical_max_jobs": 88,
     "consecutive_bad_days": 0,
@@ -425,7 +425,7 @@
   },
   "Robinhood": {
     "date": "2026-12-30",
-    "today_max_jobs": 216,
+    "today_max_jobs": 217,
     "today_last_error": null,
     "historical_max_jobs": 219,
     "consecutive_bad_days": 0,
@@ -449,10 +449,10 @@
   },
   "LinkedIn": {
     "date": "2026-12-30",
-    "today_max_jobs": 0,
-    "today_last_error": "LinkedIn: 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?f_C=1337&keywords=intern&location=United+States&start=0",
+    "today_max_jobs": 4,
+    "today_last_error": null,
     "historical_max_jobs": 117,
-    "consecutive_bad_days": 1,
+    "consecutive_bad_days": 0,
     "alerted": false
   },
   "1X": {
@@ -465,7 +465,7 @@
   },
   "Waymo": {
     "date": "2026-12-30",
-    "today_max_jobs": 290,
+    "today_max_jobs": 292,
     "today_last_error": null,
     "historical_max_jobs": 400,
     "consecutive_bad_days": 0,
@@ -529,8 +529,8 @@
   },
   "Boston Dynamics": {
     "date": "2026-12-30",
-    "today_max_jobs": 0,
-    "today_last_error": "Boston Dynamics: Boston Dynamics returned no job cards on page 1",
+    "today_max_jobs": 87,
+    "today_last_error": null,
     "historical_max_jobs": 98,
     "consecutive_bad_days": 0,
     "alerted": false
@@ -737,7 +737,7 @@
   },
   "Salesforce": {
     "date": "2026-12-30",
-    "today_max_jobs": 1121,
+    "today_max_jobs": 1122,
     "today_last_error": null,
     "historical_max_jobs": 1158,
     "consecutive_bad_days": 0,
@@ -769,9 +769,9 @@
   },
   "SpaceX": {
     "date": "2026-12-30",
-    "today_max_jobs": 3630,
+    "today_max_jobs": 3647,
     "today_last_error": null,
-    "historical_max_jobs": 3638,
+    "historical_max_jobs": 3647,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2026-12-30",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7ffaa89c0910>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f7e9c4350d0>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 12,
     "alerted": true
@@ -1320,6 +1320,6 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "www.linkedin.com": 1798662457.7584863
+    "www.linkedin.com": 1798675462.4862554
   }
 }
