@@ -41,7 +41,7 @@
   },
   "Optiver": {
     "date": "2026-12-31",
-    "today_max_jobs": 127,
+    "today_max_jobs": 129,
     "today_last_error": null,
     "historical_max_jobs": 178,
     "consecutive_bad_days": 0,
@@ -281,7 +281,7 @@
   },
   "Databricks": {
     "date": "2026-12-31",
-    "today_max_jobs": 682,
+    "today_max_jobs": 683,
     "today_last_error": null,
     "historical_max_jobs": 928,
     "consecutive_bad_days": 0,
@@ -353,7 +353,7 @@
   },
   "Anthropic": {
     "date": "2026-12-31",
-    "today_max_jobs": 735,
+    "today_max_jobs": 736,
     "today_last_error": null,
     "historical_max_jobs": 738,
     "consecutive_bad_days": 0,
@@ -361,9 +361,9 @@
   },
   "Perplexity": {
     "date": "2026-12-31",
-    "today_max_jobs": 152,
+    "today_max_jobs": 155,
     "today_last_error": null,
-    "historical_max_jobs": 153,
+    "historical_max_jobs": 155,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -737,7 +737,7 @@
   },
   "Salesforce": {
     "date": "2026-12-31",
-    "today_max_jobs": 540,
+    "today_max_jobs": 1102,
     "today_last_error": null,
     "historical_max_jobs": 1158,
     "consecutive_bad_days": 0,
@@ -978,16 +978,16 @@
   "AMD": {
     "date": "2026-12-31",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fe088ee3f10>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f4c5fc72b90>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 13,
     "alerted": true
   },
   "Cognition": {
     "date": "2026-12-31",
-    "today_max_jobs": 188,
+    "today_max_jobs": 189,
     "today_last_error": null,
-    "historical_max_jobs": 188,
+    "historical_max_jobs": 189,
     "consecutive_bad_days": 0,
     "alerted": false
   },
@@ -1265,7 +1265,7 @@
   },
   "Altera": {
     "date": "2026-12-31",
-    "today_max_jobs": 172,
+    "today_max_jobs": 174,
     "today_last_error": null,
     "historical_max_jobs": 180,
     "consecutive_bad_days": 0,
@@ -1313,13 +1313,13 @@
   },
   "Synopsys": {
     "date": "2026-12-31",
-    "today_max_jobs": 30,
+    "today_max_jobs": 32,
     "today_last_error": null,
     "historical_max_jobs": 42,
     "consecutive_bad_days": 0,
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "www.linkedin.com": 1798738705.9728024
+    "www.linkedin.com": 1798761646.8646462
   }
 }

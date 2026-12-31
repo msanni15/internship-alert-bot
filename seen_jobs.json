@@ -7468,5 +7468,23 @@
     "title": "Cloud Hardware Engineer, AWS - Early Career (2027)",
     "url": "https://www.amazon.jobs/en/jobs/10627335/cloud-hardware-engineer-aws-early-career-2027",
     "updated_at": "December 16, 2026"
+  },
+  "custom/amazon:Amazon:d3d59f58-80a8-473f-96b2-2ed321bf06eb": {
+    "company": "Amazon",
+    "title": "Cloud Hardware Development Engineer intern, Summer 2027",
+    "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
+    "updated_at": "December 31, 2026"
+  },
+  "custom/synopsys:Synopsys:105297098992": {
+    "company": "Synopsys",
+    "title": "Summer 2027: Applied AI Engineering Internship",
+    "url": "https://careers.synopsys.com/job/morrisville/summer-2027-applied-ai-engineering-internship/44408/105297098992",
+    "updated_at": "2026-12-30"
+  },
+  "custom/synopsys:Synopsys:105297099008": {
+    "company": "Synopsys",
+    "title": "Summer 2027: EDA AI Engineering Internship",
+    "url": "https://careers.synopsys.com/job/sunnyvale/summer-2027-eda-ai-engineering-internship/44408/105297099008",
+    "updated_at": "2026-12-30"
   }
 }
