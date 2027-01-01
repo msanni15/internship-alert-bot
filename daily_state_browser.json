@@ -714,5 +714,9 @@
   "2026-12-31": {
     "new_jobs_found": 1,
     "daily_summary_sent": false
+  },
+  "2027-01-01": {
+    "new_jobs_found": 0,
+    "daily_summary_sent": false
   }
 }
