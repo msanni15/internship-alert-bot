@@ -717,6 +717,10 @@
   },
   "2027-01-01": {
     "new_jobs_found": 0,
+    "daily_summary_sent": true
+  },
+  "2027-01-02": {
+    "new_jobs_found": 0,
     "daily_summary_sent": false
   }
 }
