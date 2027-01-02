@@ -209,7 +209,7 @@
   },
   "Intel": {
     "date": "2027-01-01",
-    "today_max_jobs": 80,
+    "today_max_jobs": 460,
     "today_last_error": null,
     "historical_max_jobs": 798,
     "consecutive_bad_days": 0,
@@ -217,7 +217,7 @@
   },
   "Broadcom": {
     "date": "2027-01-01",
-    "today_max_jobs": 100,
+    "today_max_jobs": 527,
     "today_last_error": null,
     "historical_max_jobs": 548,
     "consecutive_bad_days": 0,
@@ -225,7 +225,7 @@
   },
   "Marvell": {
     "date": "2027-01-01",
-    "today_max_jobs": 80,
+    "today_max_jobs": 460,
     "today_last_error": null,
     "historical_max_jobs": 471,
     "consecutive_bad_days": 0,
@@ -425,7 +425,7 @@
   },
   "Robinhood": {
     "date": "2027-01-01",
-    "today_max_jobs": 199,
+    "today_max_jobs": 201,
     "today_last_error": null,
     "historical_max_jobs": 219,
     "consecutive_bad_days": 0,
@@ -793,7 +793,7 @@
   },
   "Cadence": {
     "date": "2027-01-01",
-    "today_max_jobs": 80,
+    "today_max_jobs": 498,
     "today_last_error": null,
     "historical_max_jobs": 541,
     "consecutive_bad_days": 0,
@@ -978,7 +978,7 @@
   "AMD": {
     "date": "2027-01-01",
     "today_max_jobs": 0,
-    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f4ae48bba90>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
+    "today_last_error": "AMD: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?limit=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f9448c87010>, 'Connection to careers.amd.com timed out. (connect timeout=45)'))",
     "historical_max_jobs": 1354,
     "consecutive_bad_days": 14,
     "alerted": true
@@ -1265,7 +1265,7 @@
   },
   "Altera": {
     "date": "2027-01-01",
-    "today_max_jobs": 79,
+    "today_max_jobs": 176,
     "today_last_error": null,
     "historical_max_jobs": 180,
     "consecutive_bad_days": 0,
@@ -1320,6 +1320,6 @@
     "alerted": false
   },
   "_rate_limit_cooldowns": {
-    "www.linkedin.com": 1798825930.4458227
+    "www.linkedin.com": 1798848525.605309
   }
 }
